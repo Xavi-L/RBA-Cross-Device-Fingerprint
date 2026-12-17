@@ -1,0 +1,4443 @@
+{
+  "experiment": "E2_leave_out",
+  "generated_at": "2026-12-17T08:30:18.966059+00:00",
+  "repro_command": "deliverables/cross_endpoint_four_view_comparison_v1/.runtime/bin/python -B deliverables/rebuttal_submission55_v1/e2_leave_out/run.py",
+  "tzdb": {
+    "directory_is_default": true,
+    "actual_version": "2026f",
+    "frozen_pinned_version": "2026c",
+    "matches_frozen": false
+  },
+  "selector_parity": {
+    "all_matched": true,
+    "folds": {
+      "WEBGL1-LOEO-v1-01": {
+        "exact_match": true,
+        "refit_clauses": [
+          "CAT:NW-006:POSITIVE",
+          "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+          "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+          "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+          "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+          "RSR-LANG-FIRST-v1:POSITIVE"
+        ],
+        "frozen_clauses": [
+          "CAT:NW-006:POSITIVE",
+          "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+          "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+          "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+          "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+          "RSR-LANG-FIRST-v1:POSITIVE"
+        ]
+      },
+      "WEBGL1-LOEO-v1-02": {
+        "exact_match": true,
+        "refit_clauses": [
+          "CAT:NW-006:POSITIVE",
+          "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+          "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+          "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+          "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+          "RSR-LANG-FIRST-v1:POSITIVE"
+        ],
+        "frozen_clauses": [
+          "CAT:NW-006:POSITIVE",
+          "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+          "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+          "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+          "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+          "RSR-LANG-FIRST-v1:POSITIVE"
+        ]
+      },
+      "WEBGL1-LOEO-v1-03": {
+        "exact_match": true,
+        "refit_clauses": [
+          "CAT:NW-006:POSITIVE",
+          "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+          "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+          "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+          "RSR-LANG-FIRST-v1:POSITIVE"
+        ],
+        "frozen_clauses": [
+          "CAT:NW-006:POSITIVE",
+          "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+          "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+          "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+          "RSR-LANG-FIRST-v1:POSITIVE"
+        ]
+      }
+    }
+  },
+  "e2a_loro": {
+    "per_recipe": {
+      "w6-tool-054-legacy-default-v1": {
+        "bucket": "shared_or_invariant",
+        "data_driven": {
+          "attack": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "with_prior": {
+          "attack": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "folds": {
+          "WEBGL1-LOEO-v1-01": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          }
+        }
+      },
+      "w6-tool-055-legacy-default-v1": {
+        "bucket": "shared_or_invariant",
+        "data_driven": {
+          "attack": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "with_prior": {
+          "attack": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "folds": {
+          "WEBGL1-LOEO-v1-01": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          }
+        }
+      },
+      "w6-tool-056-legacy-default-v1": {
+        "bucket": "shared_or_invariant",
+        "data_driven": {
+          "attack": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "with_prior": {
+          "attack": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "folds": {
+          "WEBGL1-LOEO-v1-01": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          }
+        }
+      },
+      "w6-tool-058-legacy-default-v1": {
+        "bucket": "shared_or_invariant",
+        "data_driven": {
+          "attack": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "with_prior": {
+          "attack": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "folds": {
+          "WEBGL1-LOEO-v1-01": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          }
+        }
+      },
+      "w9-rule-boundary-cdp-ua-only-v1": {
+        "bucket": "shared_or_invariant",
+        "data_driven": {
+          "attack": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "with_prior": {
+          "attack": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "folds": {
+          "WEBGL1-LOEO-v1-01": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          }
+        }
+      },
+      "w9-rule-boundary-cdp-platform-only-v1": {
+        "bucket": "shared_or_invariant",
+        "data_driven": {
+          "attack": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "with_prior": {
+          "attack": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "folds": {
+          "WEBGL1-LOEO-v1-01": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          }
+        }
+      },
+      "w9-rule-boundary-cdp-ua-platform-desktop-v1": {
+        "bucket": "shared_or_invariant",
+        "data_driven": {
+          "attack": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "with_prior": {
+          "attack": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "folds": {
+          "WEBGL1-LOEO-v1-01": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          }
+        }
+      },
+      "w9-stealth-boundary-languages-only-v1": {
+        "bucket": "isolated_single_attr",
+        "data_driven": {
+          "attack": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "with_prior": {
+          "attack": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "folds": {
+          "WEBGL1-LOEO-v1-01": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          }
+        }
+      },
+      "w9-stealth-boundary-plugins-mime-v1": {
+        "bucket": "isolated_single_attr",
+        "data_driven": {
+          "attack": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "with_prior": {
+          "attack": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "folds": {
+          "WEBGL1-LOEO-v1-01": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          }
+        }
+      },
+      "w10-cdp-emulation-timezone-only-v1": {
+        "bucket": "shared_or_invariant",
+        "data_driven": {
+          "attack": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "with_prior": {
+          "attack": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "folds": {
+          "WEBGL1-LOEO-v1-01": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE"
+            ],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE"
+            ],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE"
+            ],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          }
+        }
+      },
+      "w9-rule-boundary-cdp-resource-pair-v1": {
+        "bucket": "shared_or_invariant",
+        "data_driven": {
+          "attack": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "with_prior": {
+          "attack": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "folds": {
+          "WEBGL1-LOEO-v1-01": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          }
+        }
+      },
+      "w10-cdp-emulation-screen-metrics-only-v1": {
+        "bucket": "isolated_single_attr",
+        "data_driven": {
+          "attack": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "with_prior": {
+          "attack": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "folds": {
+          "WEBGL1-LOEO-v1-01": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          }
+        }
+      },
+      "w9-rule-boundary-cdp-webdriver-only-v1": {
+        "bucket": "observability_probe",
+        "data_driven": {
+          "attack": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "with_prior": {
+          "attack": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "folds": {
+          "WEBGL1-LOEO-v1-01": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          }
+        }
+      },
+      "w9-stealth-boundary-webgl-pair-v1": {
+        "bucket": "observability_probe",
+        "data_driven": {
+          "attack": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "with_prior": {
+          "attack": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "normal": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          }
+        },
+        "folds": {
+          "WEBGL1-LOEO-v1-01": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "clauses_data": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "prior_added": [],
+            "mtc_res_data": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            },
+            "mtc_res_prior": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          }
+        }
+      }
+    },
+    "totals": {
+      "data_driven": {
+        "all_14": {
+          "recipes": 14,
+          "attack": {
+            "N": 126,
+            "T": 81,
+            "F": 45,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 126
+          },
+          "normal": {
+            "N": 252,
+            "T": 0,
+            "F": 252,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 252
+          }
+        },
+        "non_probe_12": {
+          "recipes": 12,
+          "attack": {
+            "N": 108,
+            "T": 81,
+            "F": 27,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 108
+          },
+          "normal": {
+            "N": 216,
+            "T": 0,
+            "F": 216,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 216
+          }
+        },
+        "shared_or_invariant_9": {
+          "recipes": 9,
+          "attack": {
+            "N": 81,
+            "T": 72,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 81
+          },
+          "normal": {
+            "N": 162,
+            "T": 0,
+            "F": 162,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 162
+          }
+        },
+        "isolated_single_attr_3": {
+          "recipes": 3,
+          "attack": {
+            "N": 27,
+            "T": 9,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 27
+          },
+          "normal": {
+            "N": 54,
+            "T": 0,
+            "F": 54,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 54
+          }
+        },
+        "observability_probe_2": {
+          "recipes": 2,
+          "attack": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          },
+          "normal": {
+            "N": 36,
+            "T": 0,
+            "F": 36,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 36
+          }
+        }
+      },
+      "with_prior": {
+        "all_14": {
+          "recipes": 14,
+          "attack": {
+            "N": 126,
+            "T": 90,
+            "F": 36,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 126
+          },
+          "normal": {
+            "N": 252,
+            "T": 0,
+            "F": 252,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 252
+          }
+        },
+        "non_probe_12": {
+          "recipes": 12,
+          "attack": {
+            "N": 108,
+            "T": 90,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 108
+          },
+          "normal": {
+            "N": 216,
+            "T": 0,
+            "F": 216,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 216
+          }
+        },
+        "shared_or_invariant_9": {
+          "recipes": 9,
+          "attack": {
+            "N": 81,
+            "T": 81,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 81
+          },
+          "normal": {
+            "N": 162,
+            "T": 0,
+            "F": 162,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 162
+          }
+        },
+        "isolated_single_attr_3": {
+          "recipes": 3,
+          "attack": {
+            "N": 27,
+            "T": 9,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 27
+          },
+          "normal": {
+            "N": 54,
+            "T": 0,
+            "F": 54,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 54
+          }
+        },
+        "observability_probe_2": {
+          "recipes": 2,
+          "attack": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          },
+          "normal": {
+            "N": 36,
+            "T": 0,
+            "F": 36,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 36
+          }
+        }
+      }
+    }
+  },
+  "e2b_lofo": {
+    "boundary8_to_tool4": {
+      "data_driven": {
+        "attack": {
+          "N": 36,
+          "T": 36,
+          "F": 0,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 36
+        },
+        "normal": {
+          "N": 72,
+          "T": 0,
+          "F": 72,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 72
+        },
+        "by_recipe": {
+          "w6-tool-054-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-055-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-056-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-058-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          }
+        }
+      },
+      "with_prior": {
+        "attack": {
+          "N": 36,
+          "T": 36,
+          "F": 0,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 36
+        },
+        "normal": {
+          "N": 72,
+          "T": 0,
+          "F": 72,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 72
+        },
+        "by_recipe": {
+          "w6-tool-054-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-055-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-056-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-058-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          }
+        }
+      },
+      "folds": {
+        "WEBGL1-LOEO-v1-01": {
+          "train_n": 144,
+          "clauses_data": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+            "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "prior_added": [],
+          "mtc_res_data": {
+            "N": 117,
+            "T": 1,
+            "F": 110,
+            "U": 6,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 111
+          },
+          "mtc_res_prior": {
+            "N": 117,
+            "T": 1,
+            "F": 110,
+            "U": 6,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 111
+          }
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "train_n": 144,
+          "clauses_data": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+            "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "prior_added": [],
+          "mtc_res_data": {
+            "N": 117,
+            "T": 1,
+            "F": 110,
+            "U": 6,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 111
+          },
+          "mtc_res_prior": {
+            "N": 117,
+            "T": 1,
+            "F": 110,
+            "U": 6,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 111
+          }
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "train_n": 144,
+          "clauses_data": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+            "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "prior_added": [],
+          "mtc_res_data": {
+            "N": 117,
+            "T": 0,
+            "F": 111,
+            "U": 6,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 111
+          },
+          "mtc_res_prior": {
+            "N": 117,
+            "T": 0,
+            "F": 111,
+            "U": 6,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 111
+          }
+        }
+      }
+    },
+    "tool4_to_boundary8": {
+      "data_driven": {
+        "attack": {
+          "N": 72,
+          "T": 45,
+          "F": 27,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 72
+        },
+        "normal": {
+          "N": 144,
+          "T": 0,
+          "F": 144,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 144
+        },
+        "by_recipe": {
+          "w10-cdp-emulation-screen-metrics-only-v1": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w10-cdp-emulation-timezone-only-v1": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-platform-only-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-resource-pair-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-ua-only-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-ua-platform-desktop-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-stealth-boundary-languages-only-v1": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-stealth-boundary-plugins-mime-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          }
+        }
+      },
+      "with_prior": {
+        "attack": {
+          "N": 72,
+          "T": 54,
+          "F": 18,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 72
+        },
+        "normal": {
+          "N": 144,
+          "T": 0,
+          "F": 144,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 144
+        },
+        "by_recipe": {
+          "w10-cdp-emulation-screen-metrics-only-v1": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w10-cdp-emulation-timezone-only-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-platform-only-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-resource-pair-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-ua-only-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-ua-platform-desktop-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-stealth-boundary-languages-only-v1": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-stealth-boundary-plugins-mime-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          }
+        }
+      },
+      "folds": {
+        "WEBGL1-LOEO-v1-01": {
+          "train_n": 72,
+          "clauses_data": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.navigator_layer.hardware_concurrency:LE:10.5:NEGATIVE",
+            "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE"
+          ],
+          "prior_added": [
+            "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE"
+          ],
+          "mtc_res_data": {
+            "N": 117,
+            "T": 0,
+            "F": 111,
+            "U": 6,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 111
+          },
+          "mtc_res_prior": {
+            "N": 117,
+            "T": 0,
+            "F": 111,
+            "U": 6,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 111
+          }
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "train_n": 72,
+          "clauses_data": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.navigator_layer.hardware_concurrency:LE:10.5:NEGATIVE",
+            "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE"
+          ],
+          "prior_added": [
+            "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE"
+          ],
+          "mtc_res_data": {
+            "N": 117,
+            "T": 0,
+            "F": 111,
+            "U": 6,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 111
+          },
+          "mtc_res_prior": {
+            "N": 117,
+            "T": 0,
+            "F": 111,
+            "U": 6,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 111
+          }
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "train_n": 72,
+          "clauses_data": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.navigator_layer.hardware_concurrency:LE:10.5:NEGATIVE",
+            "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE"
+          ],
+          "prior_added": [
+            "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE"
+          ],
+          "mtc_res_data": {
+            "N": 117,
+            "T": 0,
+            "F": 111,
+            "U": 6,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 111
+          },
+          "mtc_res_prior": {
+            "N": 117,
+            "T": 0,
+            "F": 111,
+            "U": 6,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 111
+          }
+        }
+      }
+    }
+  },
+  "e2c_leave_attr": {
+    "targeted_groups": {
+      "baseline_none": {
+        "excluded_fields": [],
+        "attack": {
+          "N": 126,
+          "T": 105,
+          "F": 21,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 126
+        },
+        "normal": {
+          "N": 252,
+          "T": 0,
+          "F": 252,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 252
+        },
+        "by_recipe": {
+          "w10-cdp-emulation-screen-metrics-only-v1": {
+            "N": 9,
+            "T": 6,
+            "F": 3,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w10-cdp-emulation-timezone-only-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-054-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-055-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-056-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-058-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-platform-only-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-resource-pair-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-ua-only-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-ua-platform-desktop-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-webdriver-only-v1": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-stealth-boundary-languages-only-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-stealth-boundary-plugins-mime-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-stealth-boundary-webgl-pair-v1": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          }
+        },
+        "folds": {
+          "WEBGL1-LOEO-v1-01": {
+            "clauses": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "kept_atoms": 65,
+            "total_atoms": 65,
+            "admitted_atoms": 63,
+            "mtc": {
+              "discovery": {
+                "N": 630,
+                "T": 6,
+                "F": 573,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 579
+              },
+              "development": {
+                "N": 144,
+                "T": 1,
+                "F": 135,
+                "U": 8,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 136
+              },
+              "reserved_validation": {
+                "N": 117,
+                "T": 1,
+                "F": 110,
+                "U": 6,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 111
+              }
+            }
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "clauses": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "kept_atoms": 65,
+            "total_atoms": 65,
+            "admitted_atoms": 63,
+            "mtc": {
+              "discovery": {
+                "N": 630,
+                "T": 6,
+                "F": 573,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 579
+              },
+              "development": {
+                "N": 144,
+                "T": 1,
+                "F": 135,
+                "U": 8,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 136
+              },
+              "reserved_validation": {
+                "N": 117,
+                "T": 1,
+                "F": 110,
+                "U": 6,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 111
+              }
+            }
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "clauses": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "kept_atoms": 56,
+            "total_atoms": 56,
+            "admitted_atoms": 54,
+            "mtc": {
+              "discovery": {
+                "N": 630,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 579
+              },
+              "development": {
+                "N": 144,
+                "T": 0,
+                "F": 136,
+                "U": 8,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 136
+              },
+              "reserved_validation": {
+                "N": 117,
+                "T": 0,
+                "F": 111,
+                "U": 6,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 111
+              }
+            }
+          }
+        }
+      },
+      "drop_ua_platform": {
+        "excluded_fields": [
+          "app.web_data.navigator_layer.platform",
+          "app.web_data.navigator_layer.user_agent"
+        ],
+        "attack": {
+          "N": 126,
+          "T": 78,
+          "F": 48,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 126
+        },
+        "normal": {
+          "N": 252,
+          "T": 0,
+          "F": 252,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 252
+        },
+        "by_recipe": {
+          "w10-cdp-emulation-screen-metrics-only-v1": {
+            "N": 9,
+            "T": 6,
+            "F": 3,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w10-cdp-emulation-timezone-only-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-054-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-055-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-056-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-058-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-platform-only-v1": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-resource-pair-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-ua-only-v1": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-ua-platform-desktop-v1": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-webdriver-only-v1": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-stealth-boundary-languages-only-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-stealth-boundary-plugins-mime-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-stealth-boundary-webgl-pair-v1": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          }
+        },
+        "folds": {
+          "WEBGL1-LOEO-v1-01": {
+            "clauses": [
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "kept_atoms": 54,
+            "total_atoms": 65,
+            "admitted_atoms": 52,
+            "mtc": {
+              "discovery": {
+                "N": 630,
+                "T": 6,
+                "F": 573,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 579
+              },
+              "development": {
+                "N": 144,
+                "T": 1,
+                "F": 135,
+                "U": 8,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 136
+              },
+              "reserved_validation": {
+                "N": 117,
+                "T": 1,
+                "F": 110,
+                "U": 6,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 111
+              }
+            }
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "clauses": [
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "kept_atoms": 54,
+            "total_atoms": 65,
+            "admitted_atoms": 52,
+            "mtc": {
+              "discovery": {
+                "N": 630,
+                "T": 6,
+                "F": 573,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 579
+              },
+              "development": {
+                "N": 144,
+                "T": 1,
+                "F": 135,
+                "U": 8,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 136
+              },
+              "reserved_validation": {
+                "N": 117,
+                "T": 1,
+                "F": 110,
+                "U": 6,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 111
+              }
+            }
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "clauses": [
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "kept_atoms": 45,
+            "total_atoms": 56,
+            "admitted_atoms": 43,
+            "mtc": {
+              "discovery": {
+                "N": 630,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 579
+              },
+              "development": {
+                "N": 144,
+                "T": 0,
+                "F": 136,
+                "U": 8,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 136
+              },
+              "reserved_validation": {
+                "N": 117,
+                "T": 0,
+                "F": 111,
+                "U": 6,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 111
+              }
+            }
+          }
+        }
+      },
+      "drop_mime_types": {
+        "excluded_fields": [
+          "app.web_data.automation_surface_layer.mime_types_count"
+        ],
+        "attack": {
+          "N": 126,
+          "T": 105,
+          "F": 21,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 126
+        },
+        "normal": {
+          "N": 252,
+          "T": 0,
+          "F": 252,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 252
+        },
+        "by_recipe": {
+          "w10-cdp-emulation-screen-metrics-only-v1": {
+            "N": 9,
+            "T": 6,
+            "F": 3,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w10-cdp-emulation-timezone-only-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-054-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-055-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-056-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-058-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-platform-only-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-resource-pair-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-ua-only-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-ua-platform-desktop-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-webdriver-only-v1": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-stealth-boundary-languages-only-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-stealth-boundary-plugins-mime-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-stealth-boundary-webgl-pair-v1": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          }
+        },
+        "folds": {
+          "WEBGL1-LOEO-v1-01": {
+            "clauses": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.plugins_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "kept_atoms": 64,
+            "total_atoms": 65,
+            "admitted_atoms": 62,
+            "mtc": {
+              "discovery": {
+                "N": 630,
+                "T": 6,
+                "F": 573,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 579
+              },
+              "development": {
+                "N": 144,
+                "T": 1,
+                "F": 135,
+                "U": 8,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 136
+              },
+              "reserved_validation": {
+                "N": 117,
+                "T": 1,
+                "F": 110,
+                "U": 6,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 111
+              }
+            }
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "clauses": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.plugins_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "kept_atoms": 64,
+            "total_atoms": 65,
+            "admitted_atoms": 62,
+            "mtc": {
+              "discovery": {
+                "N": 630,
+                "T": 6,
+                "F": 573,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 579
+              },
+              "development": {
+                "N": 144,
+                "T": 1,
+                "F": 135,
+                "U": 8,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 136
+              },
+              "reserved_validation": {
+                "N": 117,
+                "T": 1,
+                "F": 110,
+                "U": 6,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 111
+              }
+            }
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "clauses": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.plugins_count:LE:0.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "kept_atoms": 55,
+            "total_atoms": 56,
+            "admitted_atoms": 53,
+            "mtc": {
+              "discovery": {
+                "N": 630,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 579
+              },
+              "development": {
+                "N": 144,
+                "T": 0,
+                "F": 136,
+                "U": 8,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 136
+              },
+              "reserved_validation": {
+                "N": 117,
+                "T": 0,
+                "F": 111,
+                "U": 6,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 111
+              }
+            }
+          }
+        }
+      },
+      "drop_languages": {
+        "excluded_fields": [
+          "app.web_data.navigator_layer.language",
+          "app.web_data.navigator_layer.languages"
+        ],
+        "attack": {
+          "N": 126,
+          "T": 96,
+          "F": 30,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 126
+        },
+        "normal": {
+          "N": 252,
+          "T": 0,
+          "F": 252,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 252
+        },
+        "by_recipe": {
+          "w10-cdp-emulation-screen-metrics-only-v1": {
+            "N": 9,
+            "T": 6,
+            "F": 3,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w10-cdp-emulation-timezone-only-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-054-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-055-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-056-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-058-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-platform-only-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-resource-pair-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-ua-only-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-ua-platform-desktop-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-webdriver-only-v1": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-stealth-boundary-languages-only-v1": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-stealth-boundary-plugins-mime-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-stealth-boundary-webgl-pair-v1": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          }
+        },
+        "folds": {
+          "WEBGL1-LOEO-v1-01": {
+            "clauses": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE"
+            ],
+            "kept_atoms": 63,
+            "total_atoms": 65,
+            "admitted_atoms": 61,
+            "mtc": {
+              "discovery": {
+                "N": 630,
+                "T": 6,
+                "F": 573,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 579
+              },
+              "development": {
+                "N": 144,
+                "T": 1,
+                "F": 135,
+                "U": 8,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 136
+              },
+              "reserved_validation": {
+                "N": 117,
+                "T": 1,
+                "F": 110,
+                "U": 6,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 111
+              }
+            }
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "clauses": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE"
+            ],
+            "kept_atoms": 63,
+            "total_atoms": 65,
+            "admitted_atoms": 61,
+            "mtc": {
+              "discovery": {
+                "N": 630,
+                "T": 6,
+                "F": 573,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 579
+              },
+              "development": {
+                "N": 144,
+                "T": 1,
+                "F": 135,
+                "U": 8,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 136
+              },
+              "reserved_validation": {
+                "N": 117,
+                "T": 1,
+                "F": 110,
+                "U": 6,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 111
+              }
+            }
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "clauses": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE"
+            ],
+            "kept_atoms": 54,
+            "total_atoms": 56,
+            "admitted_atoms": 52,
+            "mtc": {
+              "discovery": {
+                "N": 630,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 579
+              },
+              "development": {
+                "N": 144,
+                "T": 0,
+                "F": 136,
+                "U": 8,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 136
+              },
+              "reserved_validation": {
+                "N": 117,
+                "T": 0,
+                "F": 111,
+                "U": 6,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 111
+              }
+            }
+          }
+        }
+      },
+      "drop_memory": {
+        "excluded_fields": [
+          "app.android_native_data.memory_layer.total_memory_gb",
+          "app.web_data.navigator_layer.device_memory"
+        ],
+        "attack": {
+          "N": 126,
+          "T": 96,
+          "F": 30,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 126
+        },
+        "normal": {
+          "N": 252,
+          "T": 0,
+          "F": 252,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 252
+        },
+        "by_recipe": {
+          "w10-cdp-emulation-screen-metrics-only-v1": {
+            "N": 9,
+            "T": 6,
+            "F": 3,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w10-cdp-emulation-timezone-only-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-054-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-055-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-056-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-058-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-platform-only-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-resource-pair-v1": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-ua-only-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-ua-platform-desktop-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-webdriver-only-v1": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-stealth-boundary-languages-only-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-stealth-boundary-plugins-mime-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-stealth-boundary-webgl-pair-v1": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          }
+        },
+        "folds": {
+          "WEBGL1-LOEO-v1-01": {
+            "clauses": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "kept_atoms": 63,
+            "total_atoms": 65,
+            "admitted_atoms": 61,
+            "mtc": {
+              "discovery": {
+                "N": 630,
+                "T": 6,
+                "F": 621,
+                "U": 3,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 627
+              },
+              "development": {
+                "N": 144,
+                "T": 1,
+                "F": 142,
+                "U": 1,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 143
+              },
+              "reserved_validation": {
+                "N": 117,
+                "T": 1,
+                "F": 116,
+                "U": 0,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 117
+              }
+            }
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "clauses": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "kept_atoms": 63,
+            "total_atoms": 65,
+            "admitted_atoms": 61,
+            "mtc": {
+              "discovery": {
+                "N": 630,
+                "T": 6,
+                "F": 621,
+                "U": 3,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 627
+              },
+              "development": {
+                "N": 144,
+                "T": 1,
+                "F": 142,
+                "U": 1,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 143
+              },
+              "reserved_validation": {
+                "N": 117,
+                "T": 1,
+                "F": 116,
+                "U": 0,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 117
+              }
+            }
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "clauses": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "kept_atoms": 54,
+            "total_atoms": 56,
+            "admitted_atoms": 52,
+            "mtc": {
+              "discovery": {
+                "N": 630,
+                "T": 0,
+                "F": 627,
+                "U": 3,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 627
+              },
+              "development": {
+                "N": 144,
+                "T": 0,
+                "F": 143,
+                "U": 1,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 143
+              },
+              "reserved_validation": {
+                "N": 117,
+                "T": 0,
+                "F": 117,
+                "U": 0,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 117
+              }
+            }
+          }
+        }
+      },
+      "drop_timezone": {
+        "excluded_fields": [
+          "app.android_native_data.locale_timezone_layer.native_timezone_id",
+          "app.android_native_data.locale_timezone_layer.native_timezone_offset_min",
+          "app.web_data.execution_layer.timezone_offset"
+        ],
+        "attack": {
+          "N": 126,
+          "T": 96,
+          "F": 30,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 126
+        },
+        "normal": {
+          "N": 252,
+          "T": 0,
+          "F": 252,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 252
+        },
+        "by_recipe": {
+          "w10-cdp-emulation-screen-metrics-only-v1": {
+            "N": 9,
+            "T": 6,
+            "F": 3,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w10-cdp-emulation-timezone-only-v1": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-054-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-055-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-056-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w6-tool-058-legacy-default-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-platform-only-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-resource-pair-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-ua-only-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-ua-platform-desktop-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-rule-boundary-cdp-webdriver-only-v1": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-stealth-boundary-languages-only-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-stealth-boundary-plugins-mime-v1": {
+            "N": 9,
+            "T": 9,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          },
+          "w9-stealth-boundary-webgl-pair-v1": {
+            "N": 9,
+            "T": 0,
+            "F": 9,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 9
+          }
+        },
+        "folds": {
+          "WEBGL1-LOEO-v1-01": {
+            "clauses": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "kept_atoms": 63,
+            "total_atoms": 65,
+            "admitted_atoms": 61,
+            "mtc": {
+              "discovery": {
+                "N": 630,
+                "T": 6,
+                "F": 573,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 579
+              },
+              "development": {
+                "N": 144,
+                "T": 1,
+                "F": 135,
+                "U": 8,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 136
+              },
+              "reserved_validation": {
+                "N": 117,
+                "T": 1,
+                "F": 110,
+                "U": 6,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 111
+              }
+            }
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "clauses": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "kept_atoms": 63,
+            "total_atoms": 65,
+            "admitted_atoms": 61,
+            "mtc": {
+              "discovery": {
+                "N": 630,
+                "T": 6,
+                "F": 573,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 579
+              },
+              "development": {
+                "N": 144,
+                "T": 1,
+                "F": 135,
+                "U": 8,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 136
+              },
+              "reserved_validation": {
+                "N": 117,
+                "T": 1,
+                "F": 110,
+                "U": 6,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 111
+              }
+            }
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "clauses": [
+              "CAT:NW-006:POSITIVE",
+              "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+              "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "RSR-LANG-FIRST-v1:POSITIVE"
+            ],
+            "kept_atoms": 54,
+            "total_atoms": 56,
+            "admitted_atoms": 52,
+            "mtc": {
+              "discovery": {
+                "N": 630,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 579
+              },
+              "development": {
+                "N": 144,
+                "T": 0,
+                "F": 136,
+                "U": 8,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 136
+              },
+              "reserved_validation": {
+                "N": 117,
+                "T": 0,
+                "F": 111,
+                "U": 6,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0,
+                "defined": 111
+              }
+            }
+          }
+        }
+      }
+    },
+    "random_masking": {
+      "random_mask_20pct": {
+        "fraction": 0.2,
+        "mean_attack_T": 101.0,
+        "seeds": {
+          "101": {
+            "attack": {
+              "N": 126,
+              "T": 102,
+              "F": 24,
+              "U": 0,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 126
+            },
+            "normal": {
+              "N": 252,
+              "T": 0,
+              "F": 252,
+              "U": 0,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 252
+            },
+            "mtc_reserved_T_by_fold": [
+              1,
+              1,
+              1
+            ]
+          },
+          "202": {
+            "attack": {
+              "N": 126,
+              "T": 102,
+              "F": 24,
+              "U": 0,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 126
+            },
+            "normal": {
+              "N": 252,
+              "T": 0,
+              "F": 252,
+              "U": 0,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 252
+            },
+            "mtc_reserved_T_by_fold": [
+              1,
+              1,
+              1
+            ]
+          },
+          "303": {
+            "attack": {
+              "N": 126,
+              "T": 99,
+              "F": 27,
+              "U": 0,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 126
+            },
+            "normal": {
+              "N": 252,
+              "T": 0,
+              "F": 252,
+              "U": 0,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 252
+            },
+            "mtc_reserved_T_by_fold": [
+              1,
+              1,
+              0
+            ]
+          }
+        }
+      },
+      "random_mask_40pct": {
+        "fraction": 0.4,
+        "mean_attack_T": 91.0,
+        "seeds": {
+          "101": {
+            "attack": {
+              "N": 126,
+              "T": 96,
+              "F": 30,
+              "U": 0,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 126
+            },
+            "normal": {
+              "N": 252,
+              "T": 0,
+              "F": 252,
+              "U": 0,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 252
+            },
+            "mtc_reserved_T_by_fold": [
+              1,
+              2,
+              0
+            ]
+          },
+          "202": {
+            "attack": {
+              "N": 126,
+              "T": 96,
+              "F": 30,
+              "U": 0,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 126
+            },
+            "normal": {
+              "N": 252,
+              "T": 0,
+              "F": 252,
+              "U": 0,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 252
+            },
+            "mtc_reserved_T_by_fold": [
+              2,
+              1,
+              0
+            ]
+          },
+          "303": {
+            "attack": {
+              "N": 126,
+              "T": 81,
+              "F": 45,
+              "U": 0,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 126
+            },
+            "normal": {
+              "N": 252,
+              "T": 0,
+              "F": 252,
+              "U": 0,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 252
+            },
+            "mtc_reserved_T_by_fold": [
+              1,
+              1,
+              0
+            ]
+          }
+        }
+      }
+    }
+  }
+}
