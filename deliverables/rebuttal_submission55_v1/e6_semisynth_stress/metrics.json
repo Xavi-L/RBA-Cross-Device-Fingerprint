@@ -1,0 +1,498 @@
+{
+  "experiment": "E6_semisynth_stress",
+  "generated_at": "2026-12-17T08:25:37.659751+00:00",
+  "repro_command": "deliverables/cross_endpoint_four_view_comparison_v1/.runtime/bin/python -B deliverables/rebuttal_submission55_v1/e6_semisynth_stress/run.py",
+  "disclaimer": "Semi-synthetic counterfactual stress test on real-device MTC baselines. Quantifies structural boundary differences across heterogeneous real-device RAM and timezone distributions; does NOT replace end-to-end real-device attacks.",
+  "tzdb": {
+    "directory_is_default": true,
+    "actual_version": "2026f",
+    "frozen_pinned_version": "2026c",
+    "matches_frozen": false
+  },
+  "memory": {
+    "dev_plus_reserved_261": {
+      "total_records": 261,
+      "evaluable_records": 247,
+      "unperturbed_baseline_alarms": {
+        "R_REL": 0,
+        "W_gt_8": 0,
+        "W_gt_4": 150,
+        "W_gt_2": 231
+      },
+      "all_upward_spoofs": {
+        "positive_pairs": 223,
+        "hits": {
+          "R_REL": 223,
+          "W_gt_8": 185,
+          "W_gt_4": 222,
+          "W_gt_2": 223
+        }
+      },
+      "within_spec_upward_spoofs_W_le_8": {
+        "positive_pairs": 38,
+        "hits": {
+          "R_REL": 38,
+          "W_gt_8": 0,
+          "W_gt_4": 37,
+          "W_gt_2": 38
+        }
+      },
+      "by_target": {
+        "2": {
+          "W_new_gib": 2.0,
+          "positive_pairs": 0,
+          "hits": {
+            "R_REL": 0,
+            "W_gt_8": 0,
+            "W_gt_4": 0,
+            "W_gt_2": 0
+          }
+        },
+        "4": {
+          "W_new_gib": 4.0,
+          "positive_pairs": 1,
+          "hits": {
+            "R_REL": 1,
+            "W_gt_8": 0,
+            "W_gt_4": 0,
+            "W_gt_2": 1
+          }
+        },
+        "8": {
+          "W_new_gib": 8.0,
+          "positive_pairs": 37,
+          "hits": {
+            "R_REL": 37,
+            "W_gt_8": 0,
+            "W_gt_4": 37,
+            "W_gt_2": 37
+          }
+        },
+        "16": {
+          "W_new_gib": 16.0,
+          "positive_pairs": 185,
+          "hits": {
+            "R_REL": 185,
+            "W_gt_8": 185,
+            "W_gt_4": 185,
+            "W_gt_2": 185
+          }
+        }
+      }
+    },
+    "all_primary_891": {
+      "total_records": 891,
+      "evaluable_records": 826,
+      "unperturbed_baseline_alarms": {
+        "R_REL": 0,
+        "W_gt_8": 0,
+        "W_gt_4": 507,
+        "W_gt_2": 785
+      },
+      "all_upward_spoofs": {
+        "positive_pairs": 795,
+        "hits": {
+          "R_REL": 795,
+          "W_gt_8": 633,
+          "W_gt_4": 784,
+          "W_gt_2": 794
+        }
+      },
+      "within_spec_upward_spoofs_W_le_8": {
+        "positive_pairs": 162,
+        "hits": {
+          "R_REL": 162,
+          "W_gt_8": 0,
+          "W_gt_4": 151,
+          "W_gt_2": 161
+        }
+      },
+      "by_target": {
+        "2": {
+          "W_new_gib": 2.0,
+          "positive_pairs": 1,
+          "hits": {
+            "R_REL": 1,
+            "W_gt_8": 0,
+            "W_gt_4": 0,
+            "W_gt_2": 0
+          }
+        },
+        "4": {
+          "W_new_gib": 4.0,
+          "positive_pairs": 10,
+          "hits": {
+            "R_REL": 10,
+            "W_gt_8": 0,
+            "W_gt_4": 0,
+            "W_gt_2": 10
+          }
+        },
+        "8": {
+          "W_new_gib": 8.0,
+          "positive_pairs": 151,
+          "hits": {
+            "R_REL": 151,
+            "W_gt_8": 0,
+            "W_gt_4": 151,
+            "W_gt_2": 151
+          }
+        },
+        "16": {
+          "W_new_gib": 16.0,
+          "positive_pairs": 633,
+          "hits": {
+            "R_REL": 633,
+            "W_gt_8": 633,
+            "W_gt_4": 633,
+            "W_gt_2": 633
+          }
+        }
+      }
+    }
+  },
+  "timezone": {
+    "dev_plus_reserved_261": {
+      "total_records": 261,
+      "evaluable_records": 261,
+      "unperturbed_baseline_alarms": {
+        "R_TZ": 0,
+        "web_off_gt_minus480": 1
+      },
+      "web_only_spoof": {
+        "positive_pairs": 1305,
+        "hits": {
+          "R_TZ": 1305,
+          "web_off_gt_minus480": 783
+        },
+        "by_delta": {
+          "-480": {
+            "delta_min": -480,
+            "positive_pairs": 0,
+            "hits": {
+              "R_TZ": 0,
+              "web_off_gt_minus480": 0
+            }
+          },
+          "-120": {
+            "delta_min": -120,
+            "positive_pairs": 261,
+            "hits": {
+              "R_TZ": 261,
+              "web_off_gt_minus480": 0
+            }
+          },
+          "-60": {
+            "delta_min": -60,
+            "positive_pairs": 261,
+            "hits": {
+              "R_TZ": 261,
+              "web_off_gt_minus480": 0
+            }
+          },
+          "60": {
+            "delta_min": 60,
+            "positive_pairs": 261,
+            "hits": {
+              "R_TZ": 261,
+              "web_off_gt_minus480": 261
+            }
+          },
+          "120": {
+            "delta_min": 120,
+            "positive_pairs": 261,
+            "hits": {
+              "R_TZ": 261,
+              "web_off_gt_minus480": 261
+            }
+          },
+          "480": {
+            "delta_min": 480,
+            "positive_pairs": 261,
+            "hits": {
+              "R_TZ": 261,
+              "web_off_gt_minus480": 261
+            }
+          }
+        }
+      },
+      "sync_legit_shift_delta": {
+        "negative_pairs": 1305,
+        "alarms": {
+          "R_TZ": 0,
+          "web_off_gt_minus480": 783
+        },
+        "by_delta": {
+          "-480": {
+            "delta_min": -480,
+            "negative_pairs": 0,
+            "alarms": {
+              "R_TZ": 0,
+              "web_off_gt_minus480": 0
+            }
+          },
+          "-120": {
+            "delta_min": -120,
+            "negative_pairs": 261,
+            "alarms": {
+              "R_TZ": 0,
+              "web_off_gt_minus480": 0
+            }
+          },
+          "-60": {
+            "delta_min": -60,
+            "negative_pairs": 261,
+            "alarms": {
+              "R_TZ": 0,
+              "web_off_gt_minus480": 0
+            }
+          },
+          "60": {
+            "delta_min": 60,
+            "negative_pairs": 261,
+            "alarms": {
+              "R_TZ": 0,
+              "web_off_gt_minus480": 261
+            }
+          },
+          "120": {
+            "delta_min": 120,
+            "negative_pairs": 261,
+            "alarms": {
+              "R_TZ": 0,
+              "web_off_gt_minus480": 261
+            }
+          },
+          "480": {
+            "delta_min": 480,
+            "negative_pairs": 261,
+            "alarms": {
+              "R_TZ": 0,
+              "web_off_gt_minus480": 261
+            }
+          }
+        }
+      },
+      "sync_legit_shift_iana_city": {
+        "negative_pairs": 1305,
+        "alarms": {
+          "R_TZ": 0,
+          "web_off_gt_minus480": 1044
+        },
+        "by_city": {
+          "Asia/Phnom_Penh": {
+            "city": "Asia/Phnom_Penh",
+            "negative_pairs": 261,
+            "alarms": {
+              "R_TZ": 0,
+              "web_off_gt_minus480": 261
+            }
+          },
+          "Asia/Tokyo": {
+            "city": "Asia/Tokyo",
+            "negative_pairs": 261,
+            "alarms": {
+              "R_TZ": 0,
+              "web_off_gt_minus480": 0
+            }
+          },
+          "Europe/London": {
+            "city": "Europe/London",
+            "negative_pairs": 261,
+            "alarms": {
+              "R_TZ": 0,
+              "web_off_gt_minus480": 261
+            }
+          },
+          "America/New_York": {
+            "city": "America/New_York",
+            "negative_pairs": 261,
+            "alarms": {
+              "R_TZ": 0,
+              "web_off_gt_minus480": 261
+            }
+          },
+          "UTC": {
+            "city": "UTC",
+            "negative_pairs": 261,
+            "alarms": {
+              "R_TZ": 0,
+              "web_off_gt_minus480": 261
+            }
+          }
+        }
+      }
+    },
+    "all_primary_891": {
+      "total_records": 891,
+      "evaluable_records": 891,
+      "unperturbed_baseline_alarms": {
+        "R_TZ": 0,
+        "web_off_gt_minus480": 3
+      },
+      "web_only_spoof": {
+        "positive_pairs": 4456,
+        "hits": {
+          "R_TZ": 4456,
+          "web_off_gt_minus480": 2675
+        },
+        "by_delta": {
+          "-480": {
+            "delta_min": -480,
+            "positive_pairs": 1,
+            "hits": {
+              "R_TZ": 1,
+              "web_off_gt_minus480": 0
+            }
+          },
+          "-120": {
+            "delta_min": -120,
+            "positive_pairs": 891,
+            "hits": {
+              "R_TZ": 891,
+              "web_off_gt_minus480": 1
+            }
+          },
+          "-60": {
+            "delta_min": -60,
+            "positive_pairs": 891,
+            "hits": {
+              "R_TZ": 891,
+              "web_off_gt_minus480": 1
+            }
+          },
+          "60": {
+            "delta_min": 60,
+            "positive_pairs": 891,
+            "hits": {
+              "R_TZ": 891,
+              "web_off_gt_minus480": 891
+            }
+          },
+          "120": {
+            "delta_min": 120,
+            "positive_pairs": 891,
+            "hits": {
+              "R_TZ": 891,
+              "web_off_gt_minus480": 891
+            }
+          },
+          "480": {
+            "delta_min": 480,
+            "positive_pairs": 891,
+            "hits": {
+              "R_TZ": 891,
+              "web_off_gt_minus480": 891
+            }
+          }
+        }
+      },
+      "sync_legit_shift_delta": {
+        "negative_pairs": 4456,
+        "alarms": {
+          "R_TZ": 0,
+          "web_off_gt_minus480": 2675
+        },
+        "by_delta": {
+          "-480": {
+            "delta_min": -480,
+            "negative_pairs": 1,
+            "alarms": {
+              "R_TZ": 0,
+              "web_off_gt_minus480": 0
+            }
+          },
+          "-120": {
+            "delta_min": -120,
+            "negative_pairs": 891,
+            "alarms": {
+              "R_TZ": 0,
+              "web_off_gt_minus480": 1
+            }
+          },
+          "-60": {
+            "delta_min": -60,
+            "negative_pairs": 891,
+            "alarms": {
+              "R_TZ": 0,
+              "web_off_gt_minus480": 1
+            }
+          },
+          "60": {
+            "delta_min": 60,
+            "negative_pairs": 891,
+            "alarms": {
+              "R_TZ": 0,
+              "web_off_gt_minus480": 891
+            }
+          },
+          "120": {
+            "delta_min": 120,
+            "negative_pairs": 891,
+            "alarms": {
+              "R_TZ": 0,
+              "web_off_gt_minus480": 891
+            }
+          },
+          "480": {
+            "delta_min": 480,
+            "negative_pairs": 891,
+            "alarms": {
+              "R_TZ": 0,
+              "web_off_gt_minus480": 891
+            }
+          }
+        }
+      },
+      "sync_legit_shift_iana_city": {
+        "negative_pairs": 4455,
+        "alarms": {
+          "R_TZ": 0,
+          "web_off_gt_minus480": 3564
+        },
+        "by_city": {
+          "Asia/Phnom_Penh": {
+            "city": "Asia/Phnom_Penh",
+            "negative_pairs": 891,
+            "alarms": {
+              "R_TZ": 0,
+              "web_off_gt_minus480": 891
+            }
+          },
+          "Asia/Tokyo": {
+            "city": "Asia/Tokyo",
+            "negative_pairs": 891,
+            "alarms": {
+              "R_TZ": 0,
+              "web_off_gt_minus480": 0
+            }
+          },
+          "Europe/London": {
+            "city": "Europe/London",
+            "negative_pairs": 891,
+            "alarms": {
+              "R_TZ": 0,
+              "web_off_gt_minus480": 891
+            }
+          },
+          "America/New_York": {
+            "city": "America/New_York",
+            "negative_pairs": 891,
+            "alarms": {
+              "R_TZ": 0,
+              "web_off_gt_minus480": 891
+            }
+          },
+          "UTC": {
+            "city": "UTC",
+            "negative_pairs": 891,
+            "alarms": {
+              "R_TZ": 0,
+              "web_off_gt_minus480": 891
+            }
+          }
+        }
+      }
+    }
+  }
+}
