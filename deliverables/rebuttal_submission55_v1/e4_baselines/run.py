@@ -125,13 +125,19 @@ def _complexity(name: str, clf) -> dict:
     return {}
 
 
-def _calibrate_threshold(probs_mtc: np.ndarray, probs_train: np.ndarray, budget: int = MTC_BUDGET) -> float:
-    # Lowest threshold tau in candidate grid with sum(probs_mtc >= tau) <= budget
+def _calibrate_threshold(
+    probs_mtc: np.ndarray,
+    probs_train: np.ndarray,
+    budget: int = MTC_BUDGET,
+    probs_clean: np.ndarray | None = None,
+    clean_budget: int | None = None,
+) -> float:
+    # Lowest threshold tau in candidate grid satisfying MTC (and optionally controlled clean) budget
     cands = sorted(set(probs_mtc.tolist()) | set(probs_train.tolist()) | {0.0, 0.5, 1.0 + 1e-9})
-    # Also include midpoints just above each unique mtc prob to be tight
     for tau in cands:
         if int(np.sum(probs_mtc >= tau)) <= budget:
-            return float(tau)
+            if probs_clean is None or clean_budget is None or int(np.sum(probs_clean >= tau)) <= clean_budget:
+                return float(tau)
     return float(1.0 + 1e-9)
 
 
@@ -214,8 +220,8 @@ def _run_e4a(ev: dict, frozen_models: dict) -> dict:
     models_out = {}
     dt_d3_parity = {}
     for name, ctor in _model_specs():
-        for cal_mode in ("default_0.5", "mtc_calibrated"):
-            mkey = name if cal_mode == "default_0.5" else f"{name}_cal"
+        for cal_mode in ("default_0.5", "mtc_calibrated", "dual_calibrated"):
+            mkey = name if cal_mode == "default_0.5" else (f"{name}_cal" if cal_mode == "mtc_calibrated" else f"{name}_dcal")
             models_out[mkey] = {
                 "base_model": name,
                 "calibration": cal_mode,
@@ -234,15 +240,20 @@ def _run_e4a(ev: dict, frozen_models: dict) -> dict:
             p_mtc_disc = clf.predict_proba(X_eval["mtc_disc"])[:, pos_idx]
             p_te = clf.predict_proba(X_te)[:, pos_idx]
             p_eval = {k: clf.predict_proba(X_eval[k])[:, pos_idx] for k in eval_sets}
+            n_ctrl_tr = len(f["train_ids"])
+            clean_mask = np.array([c_meta[sid]["phase"] != "attack" for sid in f["train_ids"]], dtype=bool)
+            p_clean_tr = p_tr[:n_ctrl_tr][clean_mask]
+            clean_budget = int(len(p_clean_tr) // 20)  # floor(168 * 0.05) = 8
             tau_cal = _calibrate_threshold(p_mtc_disc, p_tr, MTC_BUDGET)
+            tau_dcal = _calibrate_threshold(p_mtc_disc, p_tr, MTC_BUDGET, p_clean_tr, clean_budget)
             comp = _complexity(name, clf)
 
             if name == "DT_d3":
                 got = [(p >= 0.5) for p in p_te]
                 dt_d3_parity[fid] = (got == ref_tree_check[fid])
 
-            for cal_mode, tau in (("default_0.5", 0.5), ("mtc_calibrated", tau_cal)):
-                mkey = name if cal_mode == "default_0.5" else f"{name}_cal"
+            for cal_mode, tau in (("default_0.5", 0.5), ("mtc_calibrated", tau_cal), ("dual_calibrated", tau_dcal)):
+                mkey = name if cal_mode == "default_0.5" else (f"{name}_cal" if cal_mode == "mtc_calibrated" else f"{name}_dcal")
                 entry = models_out[mkey]
                 for sid, prob in zip(te_ids, p_te, strict=True):
                     if prob >= tau:
