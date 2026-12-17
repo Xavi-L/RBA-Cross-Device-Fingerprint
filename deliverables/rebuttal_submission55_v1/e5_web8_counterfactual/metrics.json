@@ -1,0 +1,2290 @@
+{
+  "experiment": "E5_web8_counterfactual",
+  "generated_at": "2026-12-17T08:28:21.015109+00:00",
+  "repro_command": "deliverables/cross_endpoint_four_view_comparison_v1/.runtime/bin/python -B deliverables/rebuttal_submission55_v1/e5_web8_counterfactual/run.py",
+  "tzdb": {
+    "directory_is_default": true,
+    "actual_version": "2026f",
+    "frozen_pinned_version": "2026c",
+    "matches_frozen": false
+  },
+  "results": {
+    "web_only_base": {
+      "main_attack": {
+        "N": 126,
+        "T": 96,
+        "F": 30,
+        "U": 0,
+        "FAILED": 0,
+        "EMPTY_MODEL": 0,
+        "defined": 126
+      },
+      "main_normal": {
+        "N": 252,
+        "T": 0,
+        "F": 252,
+        "U": 0,
+        "FAILED": 0,
+        "EMPTY_MODEL": 0,
+        "defined": 252
+      },
+      "folds": {
+        "WEBGL1-LOEO-v1-01": {
+          "sparse_clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.execution_layer.timezone_offset:LE:-480.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.execution_layer.timezone_offset:LE:-480.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "selected_R_REL": false,
+          "selected_R_WEB8": false,
+          "memory_specialist_eff": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          },
+          "memory_specialist_norm": {
+            "N": 48,
+            "T": 0,
+            "F": 48,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 48
+          },
+          "timezone_specialist_norm": {
+            "N": 30,
+            "T": 6,
+            "F": 24,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 30
+          },
+          "mtc": {
+            "discovery": {
+              "N": 630,
+              "T": 8,
+              "F": 619,
+              "U": 3,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 627
+            },
+            "development": {
+              "N": 144,
+              "T": 1,
+              "F": 142,
+              "U": 1,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 143
+            },
+            "reserved_validation": {
+              "N": 117,
+              "T": 2,
+              "F": 115,
+              "U": 0,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 117
+            }
+          },
+          "memory_candidate_stats": [
+            {
+              "clause_id": "CONTROL:app.web_data.navigator_layer.device_memory:LE:2.0:NEGATIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 554,
+                "F": 25,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": false,
+              "selection_reasons": [
+                "MTC_SET_NORMAL_BUDGET"
+              ]
+            }
+          ],
+          "retention_swaps": []
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "sparse_clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.execution_layer.timezone_offset:LE:-480.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.execution_layer.timezone_offset:LE:-480.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "selected_R_REL": false,
+          "selected_R_WEB8": false,
+          "memory_specialist_eff": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          },
+          "memory_specialist_norm": {
+            "N": 48,
+            "T": 0,
+            "F": 48,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 48
+          },
+          "timezone_specialist_norm": {
+            "N": 30,
+            "T": 6,
+            "F": 24,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 30
+          },
+          "mtc": {
+            "discovery": {
+              "N": 630,
+              "T": 8,
+              "F": 619,
+              "U": 3,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 627
+            },
+            "development": {
+              "N": 144,
+              "T": 1,
+              "F": 142,
+              "U": 1,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 143
+            },
+            "reserved_validation": {
+              "N": 117,
+              "T": 2,
+              "F": 115,
+              "U": 0,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 117
+            }
+          },
+          "memory_candidate_stats": [
+            {
+              "clause_id": "CONTROL:app.web_data.navigator_layer.device_memory:LE:2.0:NEGATIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 554,
+                "F": 25,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": false,
+              "selection_reasons": [
+                "MTC_SET_NORMAL_BUDGET"
+              ]
+            }
+          ],
+          "retention_swaps": []
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "sparse_clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.execution_layer.timezone_offset:LE:-480.0:NEGATIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.execution_layer.timezone_offset:LE:-480.0:NEGATIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "selected_R_REL": false,
+          "selected_R_WEB8": false,
+          "memory_specialist_eff": {
+            "N": 18,
+            "T": 0,
+            "F": 18,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          },
+          "memory_specialist_norm": {
+            "N": 48,
+            "T": 0,
+            "F": 48,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 48
+          },
+          "timezone_specialist_norm": {
+            "N": 30,
+            "T": 6,
+            "F": 24,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 30
+          },
+          "mtc": {
+            "discovery": {
+              "N": 630,
+              "T": 2,
+              "F": 625,
+              "U": 3,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 627
+            },
+            "development": {
+              "N": 144,
+              "T": 0,
+              "F": 143,
+              "U": 1,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 143
+            },
+            "reserved_validation": {
+              "N": 117,
+              "T": 1,
+              "F": 116,
+              "U": 0,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 117
+            }
+          },
+          "memory_candidate_stats": [
+            {
+              "clause_id": "CONTROL:app.web_data.navigator_layer.device_memory:LE:2.0:NEGATIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 554,
+                "F": 25,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": false,
+              "selection_reasons": [
+                "MTC_SET_NORMAL_BUDGET"
+              ]
+            }
+          ],
+          "retention_swaps": []
+        }
+      }
+    },
+    "web_only_plus_web8_ctrl": {
+      "main_attack": {
+        "N": 126,
+        "T": 105,
+        "F": 21,
+        "U": 0,
+        "FAILED": 0,
+        "EMPTY_MODEL": 0,
+        "defined": 126
+      },
+      "main_normal": {
+        "N": 252,
+        "T": 0,
+        "F": 252,
+        "U": 0,
+        "FAILED": 0,
+        "EMPTY_MODEL": 0,
+        "defined": 252
+      },
+      "folds": {
+        "WEBGL1-LOEO-v1-01": {
+          "sparse_clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.execution_layer.timezone_offset:LE:-480.0:NEGATIVE",
+            "CONTROL:app.web_data.navigator_layer.device_memory:LE:8.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.execution_layer.timezone_offset:LE:-480.0:NEGATIVE",
+            "CONTROL:app.web_data.navigator_layer.device_memory:LE:8.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "selected_R_REL": false,
+          "selected_R_WEB8": true,
+          "memory_specialist_eff": {
+            "N": 18,
+            "T": 6,
+            "F": 12,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          },
+          "memory_specialist_norm": {
+            "N": 48,
+            "T": 0,
+            "F": 48,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 48
+          },
+          "timezone_specialist_norm": {
+            "N": 30,
+            "T": 6,
+            "F": 24,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 30
+          },
+          "mtc": {
+            "discovery": {
+              "N": 630,
+              "T": 8,
+              "F": 571,
+              "U": 51,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 579
+            },
+            "development": {
+              "N": 144,
+              "T": 1,
+              "F": 135,
+              "U": 8,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 136
+            },
+            "reserved_validation": {
+              "N": 117,
+              "T": 2,
+              "F": 109,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "memory_candidate_stats": [
+            {
+              "clause_id": "CONTROL:app.web_data.navigator_layer.device_memory:LE:2.0:NEGATIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 554,
+                "F": 25,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": false,
+              "selection_reasons": [
+                "MTC_SET_NORMAL_BUDGET"
+              ]
+            },
+            {
+              "clause_id": "CONTROL:app.web_data.navigator_layer.device_memory:LE:8.0:NEGATIVE",
+              "controlled_attack_T": 12,
+              "attack_configurations": 2,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": true,
+              "selection_reasons": [
+                "SELECTED"
+              ]
+            }
+          ],
+          "retention_swaps": []
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "sparse_clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.execution_layer.timezone_offset:LE:-480.0:NEGATIVE",
+            "CONTROL:app.web_data.navigator_layer.device_memory:LE:8.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.execution_layer.timezone_offset:LE:-480.0:NEGATIVE",
+            "CONTROL:app.web_data.navigator_layer.device_memory:LE:8.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "selected_R_REL": false,
+          "selected_R_WEB8": true,
+          "memory_specialist_eff": {
+            "N": 18,
+            "T": 6,
+            "F": 12,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          },
+          "memory_specialist_norm": {
+            "N": 48,
+            "T": 0,
+            "F": 48,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 48
+          },
+          "timezone_specialist_norm": {
+            "N": 30,
+            "T": 6,
+            "F": 24,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 30
+          },
+          "mtc": {
+            "discovery": {
+              "N": 630,
+              "T": 8,
+              "F": 571,
+              "U": 51,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 579
+            },
+            "development": {
+              "N": 144,
+              "T": 1,
+              "F": 135,
+              "U": 8,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 136
+            },
+            "reserved_validation": {
+              "N": 117,
+              "T": 2,
+              "F": 109,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "memory_candidate_stats": [
+            {
+              "clause_id": "CONTROL:app.web_data.navigator_layer.device_memory:LE:2.0:NEGATIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 554,
+                "F": 25,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": false,
+              "selection_reasons": [
+                "MTC_SET_NORMAL_BUDGET"
+              ]
+            },
+            {
+              "clause_id": "CONTROL:app.web_data.navigator_layer.device_memory:LE:8.0:NEGATIVE",
+              "controlled_attack_T": 12,
+              "attack_configurations": 2,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": true,
+              "selection_reasons": [
+                "SELECTED"
+              ]
+            }
+          ],
+          "retention_swaps": []
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "sparse_clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.execution_layer.timezone_offset:LE:-480.0:NEGATIVE",
+            "CONTROL:app.web_data.navigator_layer.device_memory:LE:8.0:NEGATIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.execution_layer.timezone_offset:LE:-480.0:NEGATIVE",
+            "CONTROL:app.web_data.navigator_layer.device_memory:LE:8.0:NEGATIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "selected_R_REL": false,
+          "selected_R_WEB8": true,
+          "memory_specialist_eff": {
+            "N": 18,
+            "T": 6,
+            "F": 12,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          },
+          "memory_specialist_norm": {
+            "N": 48,
+            "T": 0,
+            "F": 48,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 48
+          },
+          "timezone_specialist_norm": {
+            "N": 30,
+            "T": 6,
+            "F": 24,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 30
+          },
+          "mtc": {
+            "discovery": {
+              "N": 630,
+              "T": 2,
+              "F": 577,
+              "U": 51,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 579
+            },
+            "development": {
+              "N": 144,
+              "T": 0,
+              "F": 136,
+              "U": 8,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 136
+            },
+            "reserved_validation": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "memory_candidate_stats": [
+            {
+              "clause_id": "CONTROL:app.web_data.navigator_layer.device_memory:LE:2.0:NEGATIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 554,
+                "F": 25,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": false,
+              "selection_reasons": [
+                "MTC_SET_NORMAL_BUDGET"
+              ]
+            },
+            {
+              "clause_id": "CONTROL:app.web_data.navigator_layer.device_memory:LE:8.0:NEGATIVE",
+              "controlled_attack_T": 12,
+              "attack_configurations": 2,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": true,
+              "selection_reasons": [
+                "SELECTED"
+              ]
+            }
+          ],
+          "retention_swaps": []
+        }
+      }
+    },
+    "web_only_plus_web8_cat": {
+      "main_attack": {
+        "N": 126,
+        "T": 105,
+        "F": 21,
+        "U": 0,
+        "FAILED": 0,
+        "EMPTY_MODEL": 0,
+        "defined": 126
+      },
+      "main_normal": {
+        "N": 252,
+        "T": 0,
+        "F": 252,
+        "U": 0,
+        "FAILED": 0,
+        "EMPTY_MODEL": 0,
+        "defined": 252
+      },
+      "folds": {
+        "WEBGL1-LOEO-v1-01": {
+          "sparse_clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.execution_layer.timezone_offset:LE:-480.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "EXT:WEB_MEMORY_GT_8_GIB:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.execution_layer.timezone_offset:LE:-480.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "EXT:WEB_MEMORY_GT_8_GIB:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "selected_R_REL": false,
+          "selected_R_WEB8": true,
+          "memory_specialist_eff": {
+            "N": 18,
+            "T": 6,
+            "F": 12,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          },
+          "memory_specialist_norm": {
+            "N": 48,
+            "T": 0,
+            "F": 48,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 48
+          },
+          "timezone_specialist_norm": {
+            "N": 30,
+            "T": 6,
+            "F": 24,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 30
+          },
+          "mtc": {
+            "discovery": {
+              "N": 630,
+              "T": 8,
+              "F": 571,
+              "U": 51,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 579
+            },
+            "development": {
+              "N": 144,
+              "T": 1,
+              "F": 135,
+              "U": 8,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 136
+            },
+            "reserved_validation": {
+              "N": 117,
+              "T": 2,
+              "F": 109,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "memory_candidate_stats": [
+            {
+              "clause_id": "CONTROL:app.web_data.navigator_layer.device_memory:LE:2.0:NEGATIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 554,
+                "F": 25,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": false,
+              "selection_reasons": [
+                "MTC_SET_NORMAL_BUDGET"
+              ]
+            },
+            {
+              "clause_id": "EXT:WEB_MEMORY_GT_8_GIB:POSITIVE",
+              "controlled_attack_T": 12,
+              "attack_configurations": 2,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": true,
+              "selection_reasons": [
+                "SELECTED"
+              ]
+            }
+          ],
+          "retention_swaps": []
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "sparse_clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.execution_layer.timezone_offset:LE:-480.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "EXT:WEB_MEMORY_GT_8_GIB:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.execution_layer.timezone_offset:LE:-480.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "EXT:WEB_MEMORY_GT_8_GIB:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "selected_R_REL": false,
+          "selected_R_WEB8": true,
+          "memory_specialist_eff": {
+            "N": 18,
+            "T": 6,
+            "F": 12,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          },
+          "memory_specialist_norm": {
+            "N": 48,
+            "T": 0,
+            "F": 48,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 48
+          },
+          "timezone_specialist_norm": {
+            "N": 30,
+            "T": 6,
+            "F": 24,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 30
+          },
+          "mtc": {
+            "discovery": {
+              "N": 630,
+              "T": 8,
+              "F": 571,
+              "U": 51,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 579
+            },
+            "development": {
+              "N": 144,
+              "T": 1,
+              "F": 135,
+              "U": 8,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 136
+            },
+            "reserved_validation": {
+              "N": 117,
+              "T": 2,
+              "F": 109,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "memory_candidate_stats": [
+            {
+              "clause_id": "CONTROL:app.web_data.navigator_layer.device_memory:LE:2.0:NEGATIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 554,
+                "F": 25,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": false,
+              "selection_reasons": [
+                "MTC_SET_NORMAL_BUDGET"
+              ]
+            },
+            {
+              "clause_id": "EXT:WEB_MEMORY_GT_8_GIB:POSITIVE",
+              "controlled_attack_T": 12,
+              "attack_configurations": 2,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": true,
+              "selection_reasons": [
+                "SELECTED"
+              ]
+            }
+          ],
+          "retention_swaps": []
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "sparse_clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.execution_layer.timezone_offset:LE:-480.0:NEGATIVE",
+            "EXT:WEB_MEMORY_GT_8_GIB:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.execution_layer.timezone_offset:LE:-480.0:NEGATIVE",
+            "EXT:WEB_MEMORY_GT_8_GIB:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "selected_R_REL": false,
+          "selected_R_WEB8": true,
+          "memory_specialist_eff": {
+            "N": 18,
+            "T": 6,
+            "F": 12,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          },
+          "memory_specialist_norm": {
+            "N": 48,
+            "T": 0,
+            "F": 48,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 48
+          },
+          "timezone_specialist_norm": {
+            "N": 30,
+            "T": 6,
+            "F": 24,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 30
+          },
+          "mtc": {
+            "discovery": {
+              "N": 630,
+              "T": 2,
+              "F": 577,
+              "U": 51,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 579
+            },
+            "development": {
+              "N": 144,
+              "T": 0,
+              "F": 136,
+              "U": 8,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 136
+            },
+            "reserved_validation": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "memory_candidate_stats": [
+            {
+              "clause_id": "CONTROL:app.web_data.navigator_layer.device_memory:LE:2.0:NEGATIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 554,
+                "F": 25,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": false,
+              "selection_reasons": [
+                "MTC_SET_NORMAL_BUDGET"
+              ]
+            },
+            {
+              "clause_id": "EXT:WEB_MEMORY_GT_8_GIB:POSITIVE",
+              "controlled_attack_T": 12,
+              "attack_configurations": 2,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": true,
+              "selection_reasons": [
+                "SELECTED"
+              ]
+            }
+          ],
+          "retention_swaps": []
+        }
+      }
+    },
+    "full_base": {
+      "main_attack": {
+        "N": 126,
+        "T": 105,
+        "F": 21,
+        "U": 0,
+        "FAILED": 0,
+        "EMPTY_MODEL": 0,
+        "defined": 126
+      },
+      "main_normal": {
+        "N": 252,
+        "T": 0,
+        "F": 252,
+        "U": 0,
+        "FAILED": 0,
+        "EMPTY_MODEL": 0,
+        "defined": 252
+      },
+      "folds": {
+        "WEBGL1-LOEO-v1-01": {
+          "sparse_clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+            "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+            "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "selected_R_REL": true,
+          "selected_R_WEB8": false,
+          "memory_specialist_eff": {
+            "N": 18,
+            "T": 18,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          },
+          "memory_specialist_norm": {
+            "N": 48,
+            "T": 0,
+            "F": 48,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 48
+          },
+          "timezone_specialist_norm": {
+            "N": 30,
+            "T": 0,
+            "F": 30,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 30
+          },
+          "mtc": {
+            "discovery": {
+              "N": 630,
+              "T": 6,
+              "F": 573,
+              "U": 51,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 579
+            },
+            "development": {
+              "N": 144,
+              "T": 1,
+              "F": 135,
+              "U": 8,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 136
+            },
+            "reserved_validation": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "memory_candidate_stats": [
+            {
+              "clause_id": "CONTROL:app.web_data.navigator_layer.device_memory:LE:2.0:NEGATIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 554,
+                "F": 25,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": false,
+              "selection_reasons": [
+                "MTC_SET_NORMAL_BUDGET"
+              ]
+            },
+            {
+              "clause_id": "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": true,
+              "selection_reasons": [
+                "SELECTED"
+              ]
+            }
+          ],
+          "retention_swaps": []
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "sparse_clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+            "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+            "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "selected_R_REL": true,
+          "selected_R_WEB8": false,
+          "memory_specialist_eff": {
+            "N": 18,
+            "T": 18,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          },
+          "memory_specialist_norm": {
+            "N": 48,
+            "T": 0,
+            "F": 48,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 48
+          },
+          "timezone_specialist_norm": {
+            "N": 30,
+            "T": 0,
+            "F": 30,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 30
+          },
+          "mtc": {
+            "discovery": {
+              "N": 630,
+              "T": 6,
+              "F": 573,
+              "U": 51,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 579
+            },
+            "development": {
+              "N": 144,
+              "T": 1,
+              "F": 135,
+              "U": 8,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 136
+            },
+            "reserved_validation": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "memory_candidate_stats": [
+            {
+              "clause_id": "CONTROL:app.web_data.navigator_layer.device_memory:LE:2.0:NEGATIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 554,
+                "F": 25,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": false,
+              "selection_reasons": [
+                "MTC_SET_NORMAL_BUDGET"
+              ]
+            },
+            {
+              "clause_id": "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": true,
+              "selection_reasons": [
+                "SELECTED"
+              ]
+            }
+          ],
+          "retention_swaps": []
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "sparse_clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+            "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+            "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "selected_R_REL": true,
+          "selected_R_WEB8": false,
+          "memory_specialist_eff": {
+            "N": 18,
+            "T": 18,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          },
+          "memory_specialist_norm": {
+            "N": 48,
+            "T": 0,
+            "F": 48,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 48
+          },
+          "timezone_specialist_norm": {
+            "N": 30,
+            "T": 0,
+            "F": 30,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 30
+          },
+          "mtc": {
+            "discovery": {
+              "N": 630,
+              "T": 0,
+              "F": 579,
+              "U": 51,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 579
+            },
+            "development": {
+              "N": 144,
+              "T": 0,
+              "F": 136,
+              "U": 8,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 136
+            },
+            "reserved_validation": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "memory_candidate_stats": [
+            {
+              "clause_id": "CONTROL:app.web_data.navigator_layer.device_memory:LE:2.0:NEGATIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 554,
+                "F": 25,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": false,
+              "selection_reasons": [
+                "MTC_SET_NORMAL_BUDGET"
+              ]
+            },
+            {
+              "clause_id": "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": true,
+              "selection_reasons": [
+                "SELECTED"
+              ]
+            }
+          ],
+          "retention_swaps": []
+        }
+      }
+    },
+    "full_plus_web8_ctrl": {
+      "main_attack": {
+        "N": 126,
+        "T": 105,
+        "F": 21,
+        "U": 0,
+        "FAILED": 0,
+        "EMPTY_MODEL": 0,
+        "defined": 126
+      },
+      "main_normal": {
+        "N": 252,
+        "T": 0,
+        "F": 252,
+        "U": 0,
+        "FAILED": 0,
+        "EMPTY_MODEL": 0,
+        "defined": 252
+      },
+      "folds": {
+        "WEBGL1-LOEO-v1-01": {
+          "sparse_clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+            "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+            "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "selected_R_REL": true,
+          "selected_R_WEB8": false,
+          "memory_specialist_eff": {
+            "N": 18,
+            "T": 18,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          },
+          "memory_specialist_norm": {
+            "N": 48,
+            "T": 0,
+            "F": 48,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 48
+          },
+          "timezone_specialist_norm": {
+            "N": 30,
+            "T": 0,
+            "F": 30,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 30
+          },
+          "mtc": {
+            "discovery": {
+              "N": 630,
+              "T": 6,
+              "F": 573,
+              "U": 51,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 579
+            },
+            "development": {
+              "N": 144,
+              "T": 1,
+              "F": 135,
+              "U": 8,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 136
+            },
+            "reserved_validation": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "memory_candidate_stats": [
+            {
+              "clause_id": "CONTROL:app.web_data.navigator_layer.device_memory:LE:2.0:NEGATIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 554,
+                "F": 25,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": false,
+              "selection_reasons": [
+                "MTC_SET_NORMAL_BUDGET"
+              ]
+            },
+            {
+              "clause_id": "CONTROL:app.web_data.navigator_layer.device_memory:LE:8.0:NEGATIVE",
+              "controlled_attack_T": 12,
+              "attack_configurations": 2,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": false,
+              "selection_reasons": [
+                "NOT_CHOSEN_BY_PRESPECIFIED_HEURISTIC_NO_IMPOSSIBILITY_CLAIM"
+              ]
+            },
+            {
+              "clause_id": "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": true,
+              "selection_reasons": [
+                "SELECTED"
+              ]
+            }
+          ],
+          "retention_swaps": []
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "sparse_clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+            "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+            "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "selected_R_REL": true,
+          "selected_R_WEB8": false,
+          "memory_specialist_eff": {
+            "N": 18,
+            "T": 18,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          },
+          "memory_specialist_norm": {
+            "N": 48,
+            "T": 0,
+            "F": 48,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 48
+          },
+          "timezone_specialist_norm": {
+            "N": 30,
+            "T": 0,
+            "F": 30,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 30
+          },
+          "mtc": {
+            "discovery": {
+              "N": 630,
+              "T": 6,
+              "F": 573,
+              "U": 51,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 579
+            },
+            "development": {
+              "N": 144,
+              "T": 1,
+              "F": 135,
+              "U": 8,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 136
+            },
+            "reserved_validation": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "memory_candidate_stats": [
+            {
+              "clause_id": "CONTROL:app.web_data.navigator_layer.device_memory:LE:2.0:NEGATIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 554,
+                "F": 25,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": false,
+              "selection_reasons": [
+                "MTC_SET_NORMAL_BUDGET"
+              ]
+            },
+            {
+              "clause_id": "CONTROL:app.web_data.navigator_layer.device_memory:LE:8.0:NEGATIVE",
+              "controlled_attack_T": 12,
+              "attack_configurations": 2,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": false,
+              "selection_reasons": [
+                "NOT_CHOSEN_BY_PRESPECIFIED_HEURISTIC_NO_IMPOSSIBILITY_CLAIM"
+              ]
+            },
+            {
+              "clause_id": "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": true,
+              "selection_reasons": [
+                "SELECTED"
+              ]
+            }
+          ],
+          "retention_swaps": []
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "sparse_clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+            "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+            "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "selected_R_REL": true,
+          "selected_R_WEB8": false,
+          "memory_specialist_eff": {
+            "N": 18,
+            "T": 18,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          },
+          "memory_specialist_norm": {
+            "N": 48,
+            "T": 0,
+            "F": 48,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 48
+          },
+          "timezone_specialist_norm": {
+            "N": 30,
+            "T": 0,
+            "F": 30,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 30
+          },
+          "mtc": {
+            "discovery": {
+              "N": 630,
+              "T": 0,
+              "F": 579,
+              "U": 51,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 579
+            },
+            "development": {
+              "N": 144,
+              "T": 0,
+              "F": 136,
+              "U": 8,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 136
+            },
+            "reserved_validation": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "memory_candidate_stats": [
+            {
+              "clause_id": "CONTROL:app.web_data.navigator_layer.device_memory:LE:2.0:NEGATIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 554,
+                "F": 25,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": false,
+              "selection_reasons": [
+                "MTC_SET_NORMAL_BUDGET"
+              ]
+            },
+            {
+              "clause_id": "CONTROL:app.web_data.navigator_layer.device_memory:LE:8.0:NEGATIVE",
+              "controlled_attack_T": 12,
+              "attack_configurations": 2,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": false,
+              "selection_reasons": [
+                "NOT_CHOSEN_BY_PRESPECIFIED_HEURISTIC_NO_IMPOSSIBILITY_CLAIM"
+              ]
+            },
+            {
+              "clause_id": "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": true,
+              "selection_reasons": [
+                "SELECTED"
+              ]
+            }
+          ],
+          "retention_swaps": []
+        }
+      }
+    },
+    "full_plus_web8_cat": {
+      "main_attack": {
+        "N": 126,
+        "T": 105,
+        "F": 21,
+        "U": 0,
+        "FAILED": 0,
+        "EMPTY_MODEL": 0,
+        "defined": 126
+      },
+      "main_normal": {
+        "N": 252,
+        "T": 0,
+        "F": 252,
+        "U": 0,
+        "FAILED": 0,
+        "EMPTY_MODEL": 0,
+        "defined": 252
+      },
+      "folds": {
+        "WEBGL1-LOEO-v1-01": {
+          "sparse_clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+            "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+            "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "selected_R_REL": true,
+          "selected_R_WEB8": false,
+          "memory_specialist_eff": {
+            "N": 18,
+            "T": 18,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          },
+          "memory_specialist_norm": {
+            "N": 48,
+            "T": 0,
+            "F": 48,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 48
+          },
+          "timezone_specialist_norm": {
+            "N": 30,
+            "T": 0,
+            "F": 30,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 30
+          },
+          "mtc": {
+            "discovery": {
+              "N": 630,
+              "T": 6,
+              "F": 573,
+              "U": 51,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 579
+            },
+            "development": {
+              "N": 144,
+              "T": 1,
+              "F": 135,
+              "U": 8,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 136
+            },
+            "reserved_validation": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "memory_candidate_stats": [
+            {
+              "clause_id": "CONTROL:app.web_data.navigator_layer.device_memory:LE:2.0:NEGATIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 554,
+                "F": 25,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": false,
+              "selection_reasons": [
+                "MTC_SET_NORMAL_BUDGET"
+              ]
+            },
+            {
+              "clause_id": "EXT:WEB_MEMORY_GT_8_GIB:POSITIVE",
+              "controlled_attack_T": 12,
+              "attack_configurations": 2,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": false,
+              "selection_reasons": [
+                "NOT_CHOSEN_BY_PRESPECIFIED_HEURISTIC_NO_IMPOSSIBILITY_CLAIM"
+              ]
+            },
+            {
+              "clause_id": "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": true,
+              "selection_reasons": [
+                "SELECTED"
+              ]
+            }
+          ],
+          "retention_swaps": []
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "sparse_clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+            "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE",
+            "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+            "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "selected_R_REL": true,
+          "selected_R_WEB8": false,
+          "memory_specialist_eff": {
+            "N": 18,
+            "T": 18,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          },
+          "memory_specialist_norm": {
+            "N": 48,
+            "T": 0,
+            "F": 48,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 48
+          },
+          "timezone_specialist_norm": {
+            "N": 30,
+            "T": 0,
+            "F": 30,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 30
+          },
+          "mtc": {
+            "discovery": {
+              "N": 630,
+              "T": 6,
+              "F": 573,
+              "U": 51,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 579
+            },
+            "development": {
+              "N": 144,
+              "T": 1,
+              "F": 135,
+              "U": 8,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 136
+            },
+            "reserved_validation": {
+              "N": 117,
+              "T": 1,
+              "F": 110,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "memory_candidate_stats": [
+            {
+              "clause_id": "CONTROL:app.web_data.navigator_layer.device_memory:LE:2.0:NEGATIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 554,
+                "F": 25,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": false,
+              "selection_reasons": [
+                "MTC_SET_NORMAL_BUDGET"
+              ]
+            },
+            {
+              "clause_id": "EXT:WEB_MEMORY_GT_8_GIB:POSITIVE",
+              "controlled_attack_T": 12,
+              "attack_configurations": 2,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": false,
+              "selection_reasons": [
+                "NOT_CHOSEN_BY_PRESPECIFIED_HEURISTIC_NO_IMPOSSIBILITY_CLAIM"
+              ]
+            },
+            {
+              "clause_id": "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": true,
+              "selection_reasons": [
+                "SELECTED"
+              ]
+            }
+          ],
+          "retention_swaps": []
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "sparse_clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+            "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "clauses": [
+            "CAT:NW-006:POSITIVE",
+            "CONTROL:app.web_data.automation_surface_layer.mime_types_count:LE:0.0:NEGATIVE",
+            "MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:POSITIVE",
+            "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+            "RSR-LANG-FIRST-v1:POSITIVE"
+          ],
+          "selected_R_REL": true,
+          "selected_R_WEB8": false,
+          "memory_specialist_eff": {
+            "N": 18,
+            "T": 18,
+            "F": 0,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 18
+          },
+          "memory_specialist_norm": {
+            "N": 48,
+            "T": 0,
+            "F": 48,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 48
+          },
+          "timezone_specialist_norm": {
+            "N": 30,
+            "T": 0,
+            "F": 30,
+            "U": 0,
+            "FAILED": 0,
+            "EMPTY_MODEL": 0,
+            "defined": 30
+          },
+          "mtc": {
+            "discovery": {
+              "N": 630,
+              "T": 0,
+              "F": 579,
+              "U": 51,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 579
+            },
+            "development": {
+              "N": 144,
+              "T": 0,
+              "F": 136,
+              "U": 8,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 136
+            },
+            "reserved_validation": {
+              "N": 117,
+              "T": 0,
+              "F": 111,
+              "U": 6,
+              "FAILED": 0,
+              "EMPTY_MODEL": 0,
+              "defined": 111
+            }
+          },
+          "memory_candidate_stats": [
+            {
+              "clause_id": "CONTROL:app.web_data.navigator_layer.device_memory:LE:2.0:NEGATIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 554,
+                "F": 25,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": false,
+              "selection_reasons": [
+                "MTC_SET_NORMAL_BUDGET"
+              ]
+            },
+            {
+              "clause_id": "EXT:WEB_MEMORY_GT_8_GIB:POSITIVE",
+              "controlled_attack_T": 12,
+              "attack_configurations": 2,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": false,
+              "selection_reasons": [
+                "NOT_CHOSEN_BY_PRESPECIFIED_HEURISTIC_NO_IMPOSSIBILITY_CLAIM"
+              ]
+            },
+            {
+              "clause_id": "MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:POSITIVE",
+              "controlled_attack_T": 24,
+              "attack_configurations": 4,
+              "mtc_normal": {
+                "expected": 630,
+                "defined": 579,
+                "T": 0,
+                "F": 579,
+                "U": 51,
+                "FAILED": 0,
+                "EMPTY_MODEL": 0
+              },
+              "admitted": true,
+              "selected": true,
+              "selection_reasons": [
+                "SELECTED"
+              ]
+            }
+          ],
+          "retention_swaps": []
+        }
+      }
+    }
+  }
+}
