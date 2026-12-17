@@ -1,0 +1,1914 @@
+{
+  "experiment": "E1_reserve_replay",
+  "generated_at": "2026-12-17T08:17:35.850423+00:00",
+  "repro_command": "deliverables/cross_endpoint_four_view_comparison_v1/.runtime/bin/python -B deliverables/rebuttal_submission55_v1/e1_reserve_replay/run.py",
+  "tzdb": {
+    "directory_is_default": true,
+    "actual_version": "2026f",
+    "frozen_pinned_version": "2026c",
+    "matches_frozen": false
+  },
+  "disclosure": "reserve_app_only_177 (654) never entered B_REL_TZ / App177 selection, training, or development evaluation, and is documented in dataset_release/hybridguard_v1/SOURCE_AUDIT.md. However, it was previously evaluated in a diagnostic replay (deliverables/mtc_cap8_replay_v1, 2026-10-02) using early unconstrained CAP8__WEBGL50 models, so it is reported as a frozen historical reserve replay rather than an untouched blind test set.",
+  "inventory": {
+    "app_only_177": {
+      "N": 654,
+      "brands": 28,
+      "models": 320,
+      "apis": 15,
+      "collector_versions": {
+        "11": 519,
+        "9": 135
+      },
+      "load_issue_count": 0,
+      "adapt_error_count": 0
+    },
+    "key_parity": {
+      "paired_244_app_key_count": 177,
+      "app_only_177_rows_with_key_diff": 0
+    },
+    "unseen_vs_discovery_630": {
+      "N": 231,
+      "models": 107
+    },
+    "unseen_vs_primary_891": {
+      "N": 53,
+      "models": 14,
+      "new_brands": [
+        "ZUK"
+      ],
+      "model_list": [
+        "ASK-AL00x",
+        "EVA-TL00",
+        "FDR-A01w",
+        "FLA-AL10",
+        "GIA-AN00",
+        "HUAWEI RIO-AL00",
+        "HUAWEI VNS-TL00",
+        "Lenovo K32c36",
+        "MED-AL00",
+        "Redmi 8",
+        "SM-G1600",
+        "SM-G6100",
+        "TRT-AL00",
+        "ZUK Z1"
+      ]
+    },
+    "reserve_partial": {
+      "N": 11,
+      "splits": {
+        "discovery": 9,
+        "reserved_validation": 2
+      },
+      "load_issue_count": 0,
+      "adapt_error_count": 0
+    },
+    "prior_diagnostic_replay_ref": {
+      "path": "deliverables/mtc_cap8_replay_v1/RUN.json",
+      "finished_at": "2026-10-02T09:21:39.584349+00:00",
+      "evaluation_role": "SUPPLEMENTAL_REPLAY_ON_PREVIOUSLY_USED_MTC"
+    }
+  },
+  "results": {
+    "all_654": {
+      "APP_FULL": {
+        "WEBGL1-LOEO-v1-01": {
+          "N": 654,
+          "T": 4,
+          "F": 580,
+          "U": 70,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 584,
+          "triggered_rules": {
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE": 4
+          }
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "N": 654,
+          "T": 4,
+          "F": 580,
+          "U": 70,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 584,
+          "triggered_rules": {
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE": 4
+          }
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "N": 654,
+          "T": 0,
+          "F": 584,
+          "U": 70,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 584,
+          "triggered_rules": {}
+        }
+      },
+      "A_NO_MTC_CAP": {
+        "WEBGL1-LOEO-v1-01": {
+          "N": 654,
+          "T": 654,
+          "F": 0,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 654,
+          "triggered_rules": {
+            "CONTROL:app.web_data.navigator_layer.hardware_concurrency:LE:1.0:NEGATIVE": 654,
+            "CONTROL:app.web_data.navigator_layer.languages:LE:1.0:NEGATIVE": 630,
+            "CONTROL:app.web_data.screen_layer.device_pixel_ratio:LE:2.625:NEGATIVE": 507
+          }
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "N": 654,
+          "T": 654,
+          "F": 0,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 654,
+          "triggered_rules": {
+            "CONTROL:app.web_data.navigator_layer.hardware_concurrency:LE:1.0:NEGATIVE": 654,
+            "CONTROL:app.web_data.navigator_layer.languages:LE:1.0:NEGATIVE": 630,
+            "CONTROL:app.web_data.screen_layer.device_pixel_ratio:LE:2.625:NEGATIVE": 507
+          }
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "N": 654,
+          "T": 654,
+          "F": 0,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 654,
+          "triggered_rules": {
+            "CONTROL:app.web_data.navigator_layer.hardware_concurrency:LE:1.0:NEGATIVE": 654,
+            "CONTROL:app.web_data.navigator_layer.languages:LE:1.0:NEGATIVE": 630,
+            "CONTROL:app.web_data.screen_layer.device_pixel_ratio:LE:2.625:NEGATIVE": 507
+          }
+        }
+      },
+      "A_APP_WEB_ONLY": {
+        "WEBGL1-LOEO-v1-01": {
+          "N": 654,
+          "T": 4,
+          "F": 626,
+          "U": 24,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 630,
+          "triggered_rules": {
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE": 4
+          }
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "N": 654,
+          "T": 4,
+          "F": 626,
+          "U": 24,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 630,
+          "triggered_rules": {
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE": 4
+          }
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "N": 654,
+          "T": 0,
+          "F": 630,
+          "U": 24,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 630,
+          "triggered_rules": {}
+        }
+      },
+      "A_NO_MEMORY_REL": {
+        "WEBGL1-LOEO-v1-01": {
+          "N": 654,
+          "T": 4,
+          "F": 625,
+          "U": 25,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 629,
+          "triggered_rules": {
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE": 4
+          }
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "N": 654,
+          "T": 4,
+          "F": 625,
+          "U": 25,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 629,
+          "triggered_rules": {
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE": 4
+          }
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "N": 654,
+          "T": 0,
+          "F": 629,
+          "U": 25,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 629,
+          "triggered_rules": {}
+        }
+      },
+      "A_NO_TIMEZONE_REL": {
+        "WEBGL1-LOEO-v1-01": {
+          "N": 654,
+          "T": 4,
+          "F": 581,
+          "U": 69,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 585,
+          "triggered_rules": {
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE": 4
+          }
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "N": 654,
+          "T": 4,
+          "F": 581,
+          "U": 69,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 585,
+          "triggered_rules": {
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE": 4
+          }
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "N": 654,
+          "T": 0,
+          "F": 585,
+          "U": 69,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 585,
+          "triggered_rules": {}
+        }
+      },
+      "APP_TREE": {
+        "WEBGL1-LOEO-v1-01": {
+          "N": 654,
+          "T": 0,
+          "F": 654,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 654,
+          "triggered_rules": {},
+          "has_missing_atoms": 80,
+          "path_uses_missing_atom": 0
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "N": 654,
+          "T": 0,
+          "F": 654,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 654,
+          "triggered_rules": {},
+          "has_missing_atoms": 80,
+          "path_uses_missing_atom": 0
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "N": 654,
+          "T": 0,
+          "F": 654,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 654,
+          "triggered_rules": {},
+          "has_missing_atoms": 80,
+          "path_uses_missing_atom": 0
+        }
+      }
+    },
+    "unseen_vs_discovery_630": {
+      "APP_FULL": {
+        "WEBGL1-LOEO-v1-01": {
+          "N": 231,
+          "T": 0,
+          "F": 191,
+          "U": 40,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 191,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "N": 231,
+          "T": 0,
+          "F": 191,
+          "U": 40,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 191,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "N": 231,
+          "T": 0,
+          "F": 191,
+          "U": 40,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 191,
+          "triggered_rules": {}
+        }
+      },
+      "A_NO_MTC_CAP": {
+        "WEBGL1-LOEO-v1-01": {
+          "N": 231,
+          "T": 231,
+          "F": 0,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 231,
+          "triggered_rules": {
+            "CONTROL:app.web_data.navigator_layer.hardware_concurrency:LE:1.0:NEGATIVE": 231,
+            "CONTROL:app.web_data.navigator_layer.languages:LE:1.0:NEGATIVE": 208,
+            "CONTROL:app.web_data.screen_layer.device_pixel_ratio:LE:2.625:NEGATIVE": 155
+          }
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "N": 231,
+          "T": 231,
+          "F": 0,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 231,
+          "triggered_rules": {
+            "CONTROL:app.web_data.navigator_layer.hardware_concurrency:LE:1.0:NEGATIVE": 231,
+            "CONTROL:app.web_data.navigator_layer.languages:LE:1.0:NEGATIVE": 208,
+            "CONTROL:app.web_data.screen_layer.device_pixel_ratio:LE:2.625:NEGATIVE": 155
+          }
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "N": 231,
+          "T": 231,
+          "F": 0,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 231,
+          "triggered_rules": {
+            "CONTROL:app.web_data.navigator_layer.hardware_concurrency:LE:1.0:NEGATIVE": 231,
+            "CONTROL:app.web_data.navigator_layer.languages:LE:1.0:NEGATIVE": 208,
+            "CONTROL:app.web_data.screen_layer.device_pixel_ratio:LE:2.625:NEGATIVE": 155
+          }
+        }
+      },
+      "A_APP_WEB_ONLY": {
+        "WEBGL1-LOEO-v1-01": {
+          "N": 231,
+          "T": 0,
+          "F": 208,
+          "U": 23,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 208,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "N": 231,
+          "T": 0,
+          "F": 208,
+          "U": 23,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 208,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "N": 231,
+          "T": 0,
+          "F": 208,
+          "U": 23,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 208,
+          "triggered_rules": {}
+        }
+      },
+      "A_NO_MEMORY_REL": {
+        "WEBGL1-LOEO-v1-01": {
+          "N": 231,
+          "T": 0,
+          "F": 208,
+          "U": 23,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 208,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "N": 231,
+          "T": 0,
+          "F": 208,
+          "U": 23,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 208,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "N": 231,
+          "T": 0,
+          "F": 208,
+          "U": 23,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 208,
+          "triggered_rules": {}
+        }
+      },
+      "A_NO_TIMEZONE_REL": {
+        "WEBGL1-LOEO-v1-01": {
+          "N": 231,
+          "T": 0,
+          "F": 191,
+          "U": 40,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 191,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "N": 231,
+          "T": 0,
+          "F": 191,
+          "U": 40,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 191,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "N": 231,
+          "T": 0,
+          "F": 191,
+          "U": 40,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 191,
+          "triggered_rules": {}
+        }
+      },
+      "APP_TREE": {
+        "WEBGL1-LOEO-v1-01": {
+          "N": 231,
+          "T": 0,
+          "F": 231,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 231,
+          "triggered_rules": {},
+          "has_missing_atoms": 41,
+          "path_uses_missing_atom": 0
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "N": 231,
+          "T": 0,
+          "F": 231,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 231,
+          "triggered_rules": {},
+          "has_missing_atoms": 41,
+          "path_uses_missing_atom": 0
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "N": 231,
+          "T": 0,
+          "F": 231,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 231,
+          "triggered_rules": {},
+          "has_missing_atoms": 41,
+          "path_uses_missing_atom": 0
+        }
+      }
+    },
+    "unseen_vs_primary_891": {
+      "APP_FULL": {
+        "WEBGL1-LOEO-v1-01": {
+          "N": 53,
+          "T": 0,
+          "F": 19,
+          "U": 34,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 19,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "N": 53,
+          "T": 0,
+          "F": 19,
+          "U": 34,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 19,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "N": 53,
+          "T": 0,
+          "F": 19,
+          "U": 34,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 19,
+          "triggered_rules": {}
+        }
+      },
+      "A_NO_MTC_CAP": {
+        "WEBGL1-LOEO-v1-01": {
+          "N": 53,
+          "T": 53,
+          "F": 0,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 53,
+          "triggered_rules": {
+            "CONTROL:app.web_data.navigator_layer.hardware_concurrency:LE:1.0:NEGATIVE": 53,
+            "CONTROL:app.web_data.navigator_layer.languages:LE:1.0:NEGATIVE": 31,
+            "CONTROL:app.web_data.screen_layer.device_pixel_ratio:LE:2.625:NEGATIVE": 26
+          }
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "N": 53,
+          "T": 53,
+          "F": 0,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 53,
+          "triggered_rules": {
+            "CONTROL:app.web_data.navigator_layer.hardware_concurrency:LE:1.0:NEGATIVE": 53,
+            "CONTROL:app.web_data.navigator_layer.languages:LE:1.0:NEGATIVE": 31,
+            "CONTROL:app.web_data.screen_layer.device_pixel_ratio:LE:2.625:NEGATIVE": 26
+          }
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "N": 53,
+          "T": 53,
+          "F": 0,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 53,
+          "triggered_rules": {
+            "CONTROL:app.web_data.navigator_layer.hardware_concurrency:LE:1.0:NEGATIVE": 53,
+            "CONTROL:app.web_data.navigator_layer.languages:LE:1.0:NEGATIVE": 31,
+            "CONTROL:app.web_data.screen_layer.device_pixel_ratio:LE:2.625:NEGATIVE": 26
+          }
+        }
+      },
+      "A_APP_WEB_ONLY": {
+        "WEBGL1-LOEO-v1-01": {
+          "N": 53,
+          "T": 0,
+          "F": 31,
+          "U": 22,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 31,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "N": 53,
+          "T": 0,
+          "F": 31,
+          "U": 22,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 31,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "N": 53,
+          "T": 0,
+          "F": 31,
+          "U": 22,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 31,
+          "triggered_rules": {}
+        }
+      },
+      "A_NO_MEMORY_REL": {
+        "WEBGL1-LOEO-v1-01": {
+          "N": 53,
+          "T": 0,
+          "F": 31,
+          "U": 22,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 31,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "N": 53,
+          "T": 0,
+          "F": 31,
+          "U": 22,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 31,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "N": 53,
+          "T": 0,
+          "F": 31,
+          "U": 22,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 31,
+          "triggered_rules": {}
+        }
+      },
+      "A_NO_TIMEZONE_REL": {
+        "WEBGL1-LOEO-v1-01": {
+          "N": 53,
+          "T": 0,
+          "F": 19,
+          "U": 34,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 19,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "N": 53,
+          "T": 0,
+          "F": 19,
+          "U": 34,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 19,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "N": 53,
+          "T": 0,
+          "F": 19,
+          "U": 34,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 19,
+          "triggered_rules": {}
+        }
+      },
+      "APP_TREE": {
+        "WEBGL1-LOEO-v1-01": {
+          "N": 53,
+          "T": 0,
+          "F": 53,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 53,
+          "triggered_rules": {},
+          "has_missing_atoms": 34,
+          "path_uses_missing_atom": 0
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "N": 53,
+          "T": 0,
+          "F": 53,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 53,
+          "triggered_rules": {},
+          "has_missing_atoms": 34,
+          "path_uses_missing_atom": 0
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "N": 53,
+          "T": 0,
+          "F": 53,
+          "U": 0,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 53,
+          "triggered_rules": {},
+          "has_missing_atoms": 34,
+          "path_uses_missing_atom": 0
+        }
+      }
+    },
+    "reserve_partial_11": {
+      "APP_FULL": {
+        "WEBGL1-LOEO-v1-01": {
+          "N": 11,
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "FAILED": 11,
+          "EMPTY_MODEL": 0,
+          "defined": 0,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "N": 11,
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "FAILED": 11,
+          "EMPTY_MODEL": 0,
+          "defined": 0,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "N": 11,
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "FAILED": 11,
+          "EMPTY_MODEL": 0,
+          "defined": 0,
+          "triggered_rules": {}
+        }
+      },
+      "A_NO_MTC_CAP": {
+        "WEBGL1-LOEO-v1-01": {
+          "N": 11,
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "FAILED": 11,
+          "EMPTY_MODEL": 0,
+          "defined": 0,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "N": 11,
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "FAILED": 11,
+          "EMPTY_MODEL": 0,
+          "defined": 0,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "N": 11,
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "FAILED": 11,
+          "EMPTY_MODEL": 0,
+          "defined": 0,
+          "triggered_rules": {}
+        }
+      },
+      "A_APP_WEB_ONLY": {
+        "WEBGL1-LOEO-v1-01": {
+          "N": 11,
+          "T": 0,
+          "F": 0,
+          "U": 11,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 0,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "N": 11,
+          "T": 0,
+          "F": 0,
+          "U": 11,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 0,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "N": 11,
+          "T": 0,
+          "F": 0,
+          "U": 11,
+          "FAILED": 0,
+          "EMPTY_MODEL": 0,
+          "defined": 0,
+          "triggered_rules": {}
+        }
+      },
+      "A_NO_MEMORY_REL": {
+        "WEBGL1-LOEO-v1-01": {
+          "N": 11,
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "FAILED": 11,
+          "EMPTY_MODEL": 0,
+          "defined": 0,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "N": 11,
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "FAILED": 11,
+          "EMPTY_MODEL": 0,
+          "defined": 0,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "N": 11,
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "FAILED": 11,
+          "EMPTY_MODEL": 0,
+          "defined": 0,
+          "triggered_rules": {}
+        }
+      },
+      "A_NO_TIMEZONE_REL": {
+        "WEBGL1-LOEO-v1-01": {
+          "N": 11,
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "FAILED": 11,
+          "EMPTY_MODEL": 0,
+          "defined": 0,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "N": 11,
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "FAILED": 11,
+          "EMPTY_MODEL": 0,
+          "defined": 0,
+          "triggered_rules": {}
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "N": 11,
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "FAILED": 11,
+          "EMPTY_MODEL": 0,
+          "defined": 0,
+          "triggered_rules": {}
+        }
+      },
+      "APP_TREE": {
+        "WEBGL1-LOEO-v1-01": {
+          "N": 11,
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "FAILED": 11,
+          "EMPTY_MODEL": 0,
+          "defined": 0,
+          "triggered_rules": {},
+          "has_missing_atoms": 11,
+          "path_uses_missing_atom": 0
+        },
+        "WEBGL1-LOEO-v1-02": {
+          "N": 11,
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "FAILED": 11,
+          "EMPTY_MODEL": 0,
+          "defined": 0,
+          "triggered_rules": {},
+          "has_missing_atoms": 11,
+          "path_uses_missing_atom": 0
+        },
+        "WEBGL1-LOEO-v1-03": {
+          "N": 11,
+          "T": 0,
+          "F": 0,
+          "U": 0,
+          "FAILED": 11,
+          "EMPTY_MODEL": 0,
+          "defined": 0,
+          "triggered_rules": {},
+          "has_missing_atoms": 11,
+          "path_uses_missing_atom": 0
+        }
+      }
+    }
+  },
+  "app_full_alarms_654": {
+    "WEBGL1-LOEO-v1-01": {
+      "total_alarms": 4,
+      "by_rule": {
+        "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE": 4
+      },
+      "records": [
+        {
+          "sample_id": "mtc-app-4a50fa78e8dfdb568997a3a9",
+          "split": "discovery",
+          "manufacturer": "HUAWEI",
+          "model": "DBY2-W00",
+          "android_api": 31,
+          "triggered_rules": [
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE"
+          ],
+          "inner_height": 991,
+          "device_memory": 8.0,
+          "total_memory_gb": 7.480010986328125,
+          "mime_types_count": 0,
+          "native_timezone_id": "Asia/Shanghai",
+          "web_timezone_offset": -480
+        },
+        {
+          "sample_id": "mtc-app-15c6a57d2b0d89a5accc6185",
+          "split": "discovery",
+          "manufacturer": "HUAWEI",
+          "model": "SCMR-W09",
+          "android_api": 31,
+          "triggered_rules": [
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE"
+          ],
+          "inner_height": 774,
+          "device_memory": 4.0,
+          "total_memory_gb": 5.643577575683594,
+          "mime_types_count": 0,
+          "native_timezone_id": "Asia/Shanghai",
+          "web_timezone_offset": -480
+        },
+        {
+          "sample_id": "mtc-app-128706fcb634ded931c9e2f5",
+          "split": "discovery",
+          "manufacturer": "HUAWEI",
+          "model": "SCMR-W09",
+          "android_api": 31,
+          "triggered_rules": [
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE"
+          ],
+          "inner_height": 774,
+          "device_memory": 4.0,
+          "total_memory_gb": 5.643577575683594,
+          "mime_types_count": 0,
+          "native_timezone_id": "Asia/Shanghai",
+          "web_timezone_offset": -480
+        },
+        {
+          "sample_id": "mtc-app-f4eff46329e567921c212218",
+          "split": "discovery",
+          "manufacturer": "Xiaomi",
+          "model": "2206122SC",
+          "android_api": 35,
+          "triggered_rules": [
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE"
+          ],
+          "inner_height": 713,
+          "device_memory": 8.0,
+          "total_memory_gb": 7.013607025146484,
+          "mime_types_count": 0,
+          "native_timezone_id": "Asia/Shanghai",
+          "web_timezone_offset": -480
+        }
+      ]
+    },
+    "WEBGL1-LOEO-v1-02": {
+      "total_alarms": 4,
+      "by_rule": {
+        "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE": 4
+      },
+      "records": [
+        {
+          "sample_id": "mtc-app-4a50fa78e8dfdb568997a3a9",
+          "split": "discovery",
+          "manufacturer": "HUAWEI",
+          "model": "DBY2-W00",
+          "android_api": 31,
+          "triggered_rules": [
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE"
+          ],
+          "inner_height": 991,
+          "device_memory": 8.0,
+          "total_memory_gb": 7.480010986328125,
+          "mime_types_count": 0,
+          "native_timezone_id": "Asia/Shanghai",
+          "web_timezone_offset": -480
+        },
+        {
+          "sample_id": "mtc-app-15c6a57d2b0d89a5accc6185",
+          "split": "discovery",
+          "manufacturer": "HUAWEI",
+          "model": "SCMR-W09",
+          "android_api": 31,
+          "triggered_rules": [
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE"
+          ],
+          "inner_height": 774,
+          "device_memory": 4.0,
+          "total_memory_gb": 5.643577575683594,
+          "mime_types_count": 0,
+          "native_timezone_id": "Asia/Shanghai",
+          "web_timezone_offset": -480
+        },
+        {
+          "sample_id": "mtc-app-128706fcb634ded931c9e2f5",
+          "split": "discovery",
+          "manufacturer": "HUAWEI",
+          "model": "SCMR-W09",
+          "android_api": 31,
+          "triggered_rules": [
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE"
+          ],
+          "inner_height": 774,
+          "device_memory": 4.0,
+          "total_memory_gb": 5.643577575683594,
+          "mime_types_count": 0,
+          "native_timezone_id": "Asia/Shanghai",
+          "web_timezone_offset": -480
+        },
+        {
+          "sample_id": "mtc-app-f4eff46329e567921c212218",
+          "split": "discovery",
+          "manufacturer": "Xiaomi",
+          "model": "2206122SC",
+          "android_api": 35,
+          "triggered_rules": [
+            "CONTROL:app.web_data.screen_layer.inner_height:LE:710.0:NEGATIVE"
+          ],
+          "inner_height": 713,
+          "device_memory": 8.0,
+          "total_memory_gb": 7.013607025146484,
+          "mime_types_count": 0,
+          "native_timezone_id": "Asia/Shanghai",
+          "web_timezone_offset": -480
+        }
+      ]
+    },
+    "WEBGL1-LOEO-v1-03": {
+      "total_alarms": 0,
+      "by_rule": {},
+      "records": []
+    }
+  },
+  "partial_details": [
+    {
+      "sample_id": "mtc-pair-hgpair-v1-c339b3108000c458bd181875",
+      "split": "reserved_validation",
+      "manufacturer": "HUAWEI",
+      "model": "STF-AL00",
+      "android_api": 28,
+      "collector_version": 11,
+      "layers_without_observed_fields": [
+        "webview_data",
+        "web_data"
+      ],
+      "load_issue": null,
+      "adapt_error": null,
+      "predictions": {
+        "APP_FULL": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          }
+        },
+        "A_APP_WEB_ONLY": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          }
+        },
+        "APP_TREE": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 60
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 60
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 51
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "mtc-app-6b164f8246a8bad2160c885e",
+      "split": "discovery",
+      "manufacturer": "HUAWEI",
+      "model": "JKM-AL00a",
+      "android_api": 27,
+      "collector_version": 9,
+      "layers_without_observed_fields": [
+        "webview_data",
+        "web_data"
+      ],
+      "load_issue": null,
+      "adapt_error": null,
+      "predictions": {
+        "APP_FULL": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          }
+        },
+        "A_APP_WEB_ONLY": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          }
+        },
+        "APP_TREE": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 60
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 60
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 51
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "mtc-app-cc5dd97f0dd5a174e32e85ae",
+      "split": "discovery",
+      "manufacturer": "HUAWEI",
+      "model": "JKM-AL00a",
+      "android_api": 27,
+      "collector_version": 11,
+      "layers_without_observed_fields": [
+        "webview_data",
+        "web_data"
+      ],
+      "load_issue": null,
+      "adapt_error": null,
+      "predictions": {
+        "APP_FULL": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          }
+        },
+        "A_APP_WEB_ONLY": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          }
+        },
+        "APP_TREE": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 60
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 60
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 51
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "mtc-app-6940164bef957b0a552eb536",
+      "split": "reserved_validation",
+      "manufacturer": "HUAWEI",
+      "model": "STF-AL00",
+      "android_api": 28,
+      "collector_version": 11,
+      "layers_without_observed_fields": [
+        "webview_data",
+        "web_data"
+      ],
+      "load_issue": null,
+      "adapt_error": null,
+      "predictions": {
+        "APP_FULL": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          }
+        },
+        "A_APP_WEB_ONLY": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          }
+        },
+        "APP_TREE": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 60
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 60
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 51
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "mtc-app-e8d61483b8f78084cc707773",
+      "split": "discovery",
+      "manufacturer": "HUAWEI",
+      "model": "JKM-AL00a",
+      "android_api": 27,
+      "collector_version": 11,
+      "layers_without_observed_fields": [
+        "webview_data",
+        "web_data"
+      ],
+      "load_issue": null,
+      "adapt_error": null,
+      "predictions": {
+        "APP_FULL": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          }
+        },
+        "A_APP_WEB_ONLY": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          }
+        },
+        "APP_TREE": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 60
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 60
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 51
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "mtc-app-4beb0fc57b9b225ae83fa0cb",
+      "split": "discovery",
+      "manufacturer": "HUAWEI",
+      "model": "JKM-AL00a",
+      "android_api": 27,
+      "collector_version": 11,
+      "layers_without_observed_fields": [
+        "webview_data",
+        "web_data"
+      ],
+      "load_issue": null,
+      "adapt_error": null,
+      "predictions": {
+        "APP_FULL": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          }
+        },
+        "A_APP_WEB_ONLY": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          }
+        },
+        "APP_TREE": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 60
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 60
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 51
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "mtc-app-4151e15edf0612b1894abc00",
+      "split": "discovery",
+      "manufacturer": "HUAWEI",
+      "model": "JKM-AL00a",
+      "android_api": 27,
+      "collector_version": 11,
+      "layers_without_observed_fields": [
+        "webview_data",
+        "web_data"
+      ],
+      "load_issue": null,
+      "adapt_error": null,
+      "predictions": {
+        "APP_FULL": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          }
+        },
+        "A_APP_WEB_ONLY": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          }
+        },
+        "APP_TREE": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 60
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 60
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 51
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "mtc-app-f6e541abcd3c3099f4450e49",
+      "split": "discovery",
+      "manufacturer": "HUAWEI",
+      "model": "JKM-AL00a",
+      "android_api": 27,
+      "collector_version": 11,
+      "layers_without_observed_fields": [
+        "webview_data",
+        "web_data"
+      ],
+      "load_issue": null,
+      "adapt_error": null,
+      "predictions": {
+        "APP_FULL": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          }
+        },
+        "A_APP_WEB_ONLY": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          }
+        },
+        "APP_TREE": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 60
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 60
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 51
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "mtc-app-fefae9672bc3b1d5de0e9950",
+      "split": "discovery",
+      "manufacturer": "HUAWEI",
+      "model": "JKM-AL00a",
+      "android_api": 27,
+      "collector_version": 11,
+      "layers_without_observed_fields": [
+        "webview_data",
+        "web_data"
+      ],
+      "load_issue": null,
+      "adapt_error": null,
+      "predictions": {
+        "APP_FULL": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          }
+        },
+        "A_APP_WEB_ONLY": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          }
+        },
+        "APP_TREE": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 60
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 60
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 51
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "mtc-app-ee8a0a63bb4aa9f872f775a0",
+      "split": "discovery",
+      "manufacturer": "HUAWEI",
+      "model": "JKM-AL00a",
+      "android_api": 27,
+      "collector_version": 11,
+      "layers_without_observed_fields": [
+        "webview_data",
+        "web_data"
+      ],
+      "load_issue": null,
+      "adapt_error": null,
+      "predictions": {
+        "APP_FULL": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          }
+        },
+        "A_APP_WEB_ONLY": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          }
+        },
+        "APP_TREE": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 60
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 60
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 51
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "mtc-app-fd11977c248d12b3be9956c1",
+      "split": "discovery",
+      "manufacturer": "HUAWEI",
+      "model": "JKM-AL00a",
+      "android_api": 27,
+      "collector_version": 11,
+      "layers_without_observed_fields": [
+        "webview_data",
+        "web_data"
+      ],
+      "load_issue": null,
+      "adapt_error": null,
+      "predictions": {
+        "APP_FULL": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "SELECTED_ATOM_FAILURE_NO_SHORT_CIRCUIT:MTCREL:WEB_MEMORY_ABOVE_NATIVE_POWER2_ENVELOPE:ATOM_FAILED;MTCREL:NATIVE_ZONE_AT_ACQUISITION_VS_WEB_OFFSET_DIFFERS:ATOM_FAILED",
+            "missing_atoms_count": null
+          }
+        },
+        "A_APP_WEB_ONLY": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "U",
+            "decision": "INSUFFICIENT_EVIDENCE",
+            "failure_reason": null,
+            "missing_atoms_count": null
+          }
+        },
+        "APP_TREE": {
+          "WEBGL1-LOEO-v1-01": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 60
+          },
+          "WEBGL1-LOEO-v1-02": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 60
+          },
+          "WEBGL1-LOEO-v1-03": {
+            "state": "FAILED",
+            "decision": "FAILED",
+            "failure_reason": "FAILED",
+            "missing_atoms_count": 51
+          }
+        }
+      }
+    }
+  ]
+}
