@@ -33,10 +33,10 @@ Internal code names move to App. A.5. **Atom:** 4-state predicate (50 base + 3 r
 |Linked-Browser Ext.|Optional `+C1` (paired)|`App+C1`,`PAIRED_BASE`,`App-plus-Browser`|
 
 ### §4. New Offline Experiments (E0–E6)
-- **E0:** 0/22,626 tzdb parity; MTC 891 (44 raw/40 case-folded manufacturers, 868 models, 17 Android releases 5.1.1–17 / 16 APIs) is 100% model-disjoint (0/142, 0/116); all 8 f01/f02 alarms are `inner_height>710` (f03: 0).
-- **E1:** `app_only_177` (654) & `partial` (11), 0 refits (*disclosure:* never in Integrated App selection/training/dev eval; had a 2026-10-02 diagnostic replay with `CAP8__WEBGL50`, not an untouched blind test; PVsN/hbDB/GTbD).
+- **E0:** 0/22,626 tzdb parity; MTC 891 (44 raw/40 casefold manufacturers, 868 models, 17 Android releases 5.1.1–17 / 16 APIs) is 100% model-disjoint (0/142, 0/116); all 8 f01/f02 alarms are `inner_height>710` (f03: 0).
+- **E1:** `app_only_177` (654) & `partial` (11), 0 refits (*disclosure:* never in Integrated App training/selection/dev; 2026-10-02 `CAP8__WEBGL50` diagnostic replay, not untouched blind test; PVsN/hbDB/GTbD).
 - **E2:** Doubly held-out LORO/LOFO & Leave-Attribute-Out (PVsN/aKoh/GTbD).
 - **E3:** Fault injection; 166/177 unselected fields masked → 0/351 diffs (PVsN/aKoh).
 - **E4:** 45 ML variants + Spatial/Temporal proxies (hbDB/aKoh).
 - **E5:** `R_REL` beats injected `R_WEB8` 3/3 folds (GTbD).
-- **E6:** semi-synthetic counterfactual stress test on MTC baselines, not real-device attacks (hbDB/GTbD).
+- **E6:** semi-synthetic counterfactual stress test on MTC baselines; end-to-end physical-device tampering is core future work (hbDB/GTbD).
