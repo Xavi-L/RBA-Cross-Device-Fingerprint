@@ -1,4 +1,4 @@
-"""Validate OpenReview rebuttal drafts for length, anonymity, links, and disclosures."""
+"""Validate OpenReview rebuttal drafts for length (raw & table-padded), anonymity, links, and disclosures."""
 from __future__ import annotations
 
 from pathlib import Path
@@ -17,7 +17,7 @@ FILES = (
 )
 
 TARGET_MAX_LF = 4600
-HARD_MAX_CRLF = 4900
+HARD_MAX_PADDED_CRLF = 4900
 
 FORBIDDEN = (
     r"https?://",
@@ -41,22 +41,45 @@ REQUIRED_PER_FILE = {
 }
 
 
+def pad_tables(text: str) -> str:
+    lines = text.splitlines()
+    out = []
+    i = 0
+    while i < len(lines):
+        if lines[i].startswith("|"):
+            tbl = []
+            while i < len(lines) and lines[i].startswith("|"):
+                tbl.append([c.strip() for c in lines[i].strip("|").split("|")])
+                i += 1
+            widths = [max(len(r[c]) for r in tbl) for c in range(len(tbl[0]))]
+            for r_idx, r in enumerate(tbl):
+                if r_idx == 1:
+                    out.append("| " + " | ".join("-" * max(3, w) for w in widths) + " |")
+                else:
+                    out.append("| " + " | ".join(r[c].ljust(widths[c]) for c in range(len(widths))) + " |")
+        else:
+            out.append(lines[i])
+            i += 1
+    return "\n".join(out)
+
+
 def main() -> int:
     ok = True
-    print(f"{'File':<20} {'LF':>6} {'CRLF':>6} {'UTF16':>6} {'Words':>6}  Status")
+    print(f"{'File':<18} {'RawLF':>6} {'PadLF':>6} {'PadCR':>6} {'Words':>5}  Status")
     print("-" * 68)
     for fname in FILES:
         p = REBUTTAL_DIR / fname
         text = p.read_text(encoding="utf-8")
+        padded = pad_tables(text)
         lf = len(text)
-        crlf = len(text.replace("\r\n", "\n").replace("\n", "\r\n"))
-        utf16 = len(text.encode("utf-16-le")) // 2
+        pad_lf = len(padded)
+        pad_cr = len(padded.replace("\r\n", "\n").replace("\n", "\r\n"))
         words = len(text.split())
         errs = []
         if lf > TARGET_MAX_LF:
-            errs.append(f"LF>{TARGET_MAX_LF}")
-        if crlf > HARD_MAX_CRLF:
-            errs.append(f"CRLF>{HARD_MAX_CRLF}")
+            errs.append(f"RawLF>{TARGET_MAX_LF}")
+        if pad_cr > HARD_MAX_PADDED_CRLF:
+            errs.append(f"PadCRLF>{HARD_MAX_PADDED_CRLF}")
         for pat in FORBIDDEN:
             if re.search(pat, text, flags=re.IGNORECASE):
                 errs.append(f"FORBIDDEN:{pat}")
@@ -66,7 +89,7 @@ def main() -> int:
         status = "OK" if not errs else "FAIL: " + ", ".join(errs)
         if errs:
             ok = False
-        print(f"{fname:<20} {lf:>6} {crlf:>6} {utf16:>6} {words:>6}  {status}")
+        print(f"{fname:<18} {lf:>6} {pad_lf:>6} {pad_cr:>6} {words:>5}  {status}")
     return 0 if ok else 1
 
 
